@@ -2,6 +2,12 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 09:35 SAST: C2(b) and C2c(1) answered (Claude)
+
+- C2(b): the meaning of 0:1 came later; at the time only "something between 0 and 1". The §6 meaning sentence moves to §9 (wording pending).
+- C2c(1): IS said no one, IS included, will be able to work it out. Still open: whether LOOK was IS's word or Chad's realisation, and roughly when.
+- Source unchanged.
+
 ## 2026-12-10 09:20 SAST: 0:1 answers and first dated chat mentions (Claude)
 
 - REGISTER C2: Chad saw 0:1 ("in binary, like 0|1, but instead 0:1"), against §6's "said as words". Open. Sub-question (b) re-asked.
