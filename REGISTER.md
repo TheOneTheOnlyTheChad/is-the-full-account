@@ -8,7 +8,7 @@ Statuses:
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Last updated 2026-12-10 07:40 SAST (Claude).
+Last updated 2026-12-10 07:55 SAST (Claude).
 
 ## A. Wording-pending: proposed source edits for Chad's approval
 
@@ -40,7 +40,7 @@ Method, adopted from GPT's point on C1: Chad's original lines stay. Each fix is 
 | Pay (C) | Northern Cape | Have you checked your own Booking.com account for the 5 and 10 May charges? Dundi: §7 says card, and now you think cash. Which stands, or is it unknown? |
 | Antecedents (C) / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9) have no episode in the file. Identify them, or approve removing the references. |
 | Term (C) | "Not change-slowest" (§4) | What did you mean? |
-| G3 | "Four months" | See closed note below. Claude proposes closing; GPT has it open. Chad decides. |
+| G3 | "Four months" | Chad, 10 December 2026: "i was away from my family for 4 months, i went to durban, augrabies, then africa … the africa trip was just over a week." Still open on one point: §7 and §8 (29 October 2026) put the family with Chad in Durban on 3 April 2024 (Fego slip, end of a family holiday). Does the four months count from that holiday (3 April to 24 July is about 3.7 months), or from before the plane? If from before the plane, the 3 April holiday breaks it, and one of the two needs correcting. |
 
 ## C. Records-pending: original files (Chad's previous MacBook, Durban)
 
@@ -51,6 +51,7 @@ For each file, record: the file's identity, which date field was read, the timez
 | R1 / G8 | Balcony photo | Its timestamp dates the photo attempt. The link to what you saw stays your account, since the photo shows only the view. |
 | R2 | Plane-window photo | Time and, if geotagged, position. Could give the flight date. **First.** |
 | R3 | The River Part 2 | Recording date (file) and upload date (channel), kept apart. |
+| R0 | Previous MacBook: inventory first | Before reading any one file, list what survives, read-only: Photos library (originals keep full metadata), `~/Pictures`, `~/Downloads` (AirDrop lands there), `~/Music/GarageBand`, any Time Machine backup. Chad, 10 December 2026: files copied to the hard drive were often converted (HEIC to JPEG/PNG, videos re-encoded), and the original phone dumps may have been moved and deleted. A full Africa account with photos and metadata is coming from Chad. |
 | R4 / G4 | Minister trip | Map each dated item to a leg of the journey. Chad to say which days he travelled with the minister and which countries he physically entered. 17–24 July is the overall interval, not necessarily the minister itinerary. |
 | R5 | GarageBand projects (Crazy; Song for Aiva) | Creation and modification times of the packages (Get Info, not opened in GarageBand). |
 | R6 | Uber history, call log, FlySafair bookings | Not on the Mac. These are account records. |
@@ -65,7 +66,7 @@ For each file, record: the file's identity, which date field was read, the timez
 - **What comes after** (C): broad placement is given (understood directly and seen on the plane, confirmed at Augrabies). Finer sequence unrecorded; kept as a gap.
 - **Three covers** (C): a count mismatch, kept as is. It doesn't overturn the account that all four were there.
 - **"Harming" / "killing"** (C): neither is presented as verbatim ("something like"). Ask only if Chad remembers.
-- **G3 "four months"** (proposed close, Claude): 3 April to 24 July 2024 is 112 days, about 3.7 months. "Four months" is a fair round figure, not a discrepancy. Open only if Chad says the figure meant something else.
+- ~~G3 "four months" (proposed close, Claude)~~: reopened 10 December 2026 after Chad's answer; see section B.
 
 ## E. Claude's own wording, corrected (accepted from GPT)
 

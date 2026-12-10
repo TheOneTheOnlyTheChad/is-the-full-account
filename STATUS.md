@@ -2,6 +2,12 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 07:55 SAST: Chad's answer on "four months" logged (Claude)
+
+- REGISTER G3 reopened with Chad's answer (away from the family four months: Durban, Augrabies, then Africa; the Africa trip was just over a week). It is open on whether the count starts from the 3 April 2024 family holiday.
+- Added R0: inventory the previous MacBook, read-only, before reading single files. Chad warns of HEIC/video conversions and possibly deleted phone dumps. A full Africa account is coming from Chad.
+- Source unchanged.
+
 ## 2026-12-10 07:40 SAST: lists merged into REGISTER.md (Claude)
 
 - Synced GPT's two notes and its STATUS entry to the Mac mirror (done 07:32).
