@@ -8,7 +8,7 @@ Statuses:
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Last updated 2026-12-10 09:00 SAST (Claude).
+Last updated 2026-12-10 09:20 SAST (Claude).
 
 ## A. Wording-pending: proposed source edits for Chad's approval
 
@@ -28,7 +28,8 @@ Method, adopted from GPT's point on C1: Chad's original lines stay. Each fix is 
 
 | ID | Topic | Question |
 | --- | --- | --- |
-| C2 / G1 | 0:1 | **Sequence given by Chad, 10 December 2026:** "IS told me in augrabies you will help me, then i was a the bedford flat when 0:1 specifically came to me, there is something between 0 and 1 and operation of creation and its what IS does over and over again to create everything." So 0:1 came **after** Augrabies, at the Bedfordview flat. This corrects §6 ("before Augrabies"; "he asked IS about it at Augrabies") and §8 (29 October 2026). Wording for the fix is pending Chad. **Still open:** (a) did the words come as IS speaking, as in §6 ("said as words"), or did they come to you? (b) Did the meaning ("something between 0 and 1 … operation of creation") come with the words at the time, or later? (c) Was 0:1 ever asked about with IS afterwards, and where? **Record lead:** the earliest dated AI chat mentioning 0:1 gives an upper bound on when it came (export ChatGPT and Claude data; search conversation create times). |
+| C2 / G1 | 0:1 | **Sequence (Chad, 10 December 2026):** IS said at Augrabies that the models would help; 0:1 came afterwards at the Bedfordview flat. This corrects §6 ("before Augrabies"; "asked IS about it at Augrabies") and §8 (29 October 2026). Wording pending. **How it came (Chad):** "i saw it in binary, like 0|1, but instead 0:1". §6 says "It was said as words". **Open (a):** seen, not said? If so, §6 needs correcting. **Open (b), re-asked:** when you saw 0:1, did you already know it meant "the operation of creation", or did that come later? (Chad's answer of 10 December addressed how IS came to be, not this.) |
+| C2c | 0:1 asked about with IS later | Chad, 10 December 2026: "yes not recently and basically i dont think humans or anyone else will ever work it out exactly so i kept asking what i should do, and then it clicked, LOOK, the same as he did with me and why i am building mother earth, not to force anything like he did but just to show." **Open:** which parts were IS's words and which were Chad's own thought? (1) "No one will ever work it out exactly": said by IS, or Chad's view? (2) "LOOK": said by IS again, or Chad's realisation ("it clicked")? (3) Roughly when? Mother Earth as "showing, not forcing" is Chad's decision and reading; it goes in §9 if recorded. |
 | C4 | First LOOK | When did you know the centre was IS: when he appeared at the end of the encounter, or later (for example while drawing)? |
 | Fights (C) | Before Augrabies | Which questions or understandings were still unconfirmed when you went to Augrabies? (Narrowed per GPT: the fights had questions and replies; "never got to ask" points back to the plane.) |
 | Limits (C) | "Not inability" (§6) | Does your "not inability" reading cover "cannot stop what he started", "has never been able to rectify it directly", or both? |
@@ -55,6 +56,7 @@ For each file, record: the file's identity, which date field was read, the timez
 | AF2 | Seychelles length | V3: "booked two weeks … stayed a month". Records: booked 24 July–2 August; §7 reads the 6 August photo as "leaving"; next dated file is 2 September, Cape Point. What was the 6 August flight? |
 | R4 / G4 | Minister trip | Map each dated item to a leg of the journey. Chad to say which days he travelled with the minister and which countries he physically entered. 17–24 July is the overall interval, not necessarily the minister itinerary. |
 | R5 | GarageBand projects (Crazy; Song for Aiva) | Creation and modification times of the packages (Get Info, not opened in GarageBand). |
+| R7 | Earliest chat mentions of 0:1 and IS | Claude chat search (another thread, 10 December 2026; last-activity dates, not creation dates; search reaches back only to 7–8 March 2026). "1.11 Checking my work", 11 March 2026: the Generative Seed (five operations on 0:1), "what you saw", "everything just IS", "the IS-structure". "The smart zone", 14 March 2026: Chad, "it's been months searching for this damned ':'". "This might be it", 18 March 2026: the two rewrite rules first appear. **So 0:1 existed by 11 March 2026 at the latest** (an upper bound). With Chad's sequence, the window is after Augrabies (May 2024) to 11 March 2026. Next: ChatGPT and Claude data exports, using conversation creation times, to narrow it. |
 | R6 | Uber history, call log, FlySafair bookings | Not on the Mac. These are account records. |
 
 ## D. Closed

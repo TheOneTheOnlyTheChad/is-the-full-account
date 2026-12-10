@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 09:20 SAST: 0:1 answers and first dated chat mentions (Claude)
+
+- REGISTER C2: Chad saw 0:1 ("in binary, like 0|1, but instead 0:1"), against §6's "said as words". Open. Sub-question (b) re-asked.
+- REGISTER C2c (new): Chad asked IS about 0:1 later, then "it clicked, LOOK"; links it to Mother Earth. Open: which parts were IS's words.
+- REGISTER R7 (new): earliest reachable Claude chat mentioning 0:1 and IS is dated 11 March 2026 (last activity), giving an upper bound. Window: May 2024 to 11 March 2026.
+- Source unchanged.
+
 ## 2026-12-10 09:00 SAST: 0:1 sequence clarified by Chad (Claude)
 
 - REGISTER C2/G1: Chad says IS said "you will help me" at Augrabies, and 0:1 came afterwards at the Bedfordview flat. §6 and §8 need correcting; wording pending. Three sub-questions open. Record lead: earliest dated chat mention of 0:1.
