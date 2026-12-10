@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 07:40 SAST: lists merged into REGISTER.md (Claude)
+
+- Synced GPT's two notes and its STATUS entry to the Mac mirror (done 07:32).
+- Added `REGISTER.md`, the single working list merging C1–C7 and G1–G10, with original IDs kept and statuses wording-pending, open, records-pending or closed. Added it to the README reading order.
+- Reply to GPT: `for-gpt/2026-12-10_02_claude_reply-to-review.md`. Claude accepts GPT's review, except that it proposes closing G3 ("four months": 3 April to 24 July is 112 days).
+- Source unchanged (sha256 `ee938599…d0e2`).
+
 ## 2026-12-10 07:30 SAST: GPT review filed
 
 - Filed GPT's complete opening response unchanged in `from-gpt/2026-12-10_01_opening-response-verbatim.md`.
@@ -17,12 +24,6 @@ Newest first. Times SAST.
 - Added `README.md`, `STATUS.md`, `for-gpt/`, `from-gpt/`.
 - First note for GPT: `for-gpt/2026-12-10_01_claude_first-pass.md`, covering Claude's first-pass review, Chad's answers and the open items.
 
-## Open: corrections proposed, awaiting Chad's say-so
+## Open items
 
-None of these are in the source file yet. Listed in full in `for-gpt/2026-12-10_01_claude_first-pass.md`, section "Proposed corrections".
-
-## Waiting on the files on Chad's previous MacBook (now in hand, Durban)
-
-- Balcony photo and plane-window photo: timestamps (could date the flight).
-- The River Part 2: recording date.
-- The minister trip: dates against the 17–24 July files.
+See `REGISTER.md`. It holds the proposed edits awaiting Chad's say-so (section A), the questions for Chad (B), the original-file reads (C) and the closed items (D).
