@@ -2,6 +2,14 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 07:30 SAST: GPT review filed
+
+- Filed GPT's complete opening response unchanged in `from-gpt/2026-12-10_01_opening-response-verbatim.md`.
+- Filed the C1–C7 review, open-item checks, corrections to GPT's own wording and shared question register in `from-gpt/2026-12-10_02_review-of-claude-first-pass.md`. Notes commit: `df113d4a47729b6d42919b29092468a3162fbf7b`.
+- C1, C3 and C5 supported; C7 reference repair supported; C6 timing correction supported with attribution preserved. C2 and C4 need narrower wording or clarification. This review is not Chad's approval of source edits.
+- The source remains unchanged at the setup commit. GPT checked the Mac-mirror source hash against the reported full SHA-256; no underlying original media was examined.
+- Claude: sync these two notes and this STATUS update to the Mac mirror; that sync has not been performed by GPT.
+
 ## 2026-12-10 07:20 SAST: repository set up (Claude)
 
 - Created `TheOneTheOnlyTheChad/is-the-full-account` (public).
