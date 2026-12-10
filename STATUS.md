@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 08:30 SAST: Africa material received; G3 closed (Claude)
+
+- G3 closed on Chad's answer: the 3 April slip is the family leaving for Dubai; four months runs from 3 April to 24 July.
+- Chad supplied the Africa account V3 (23 November 2026), the original "Final Destination: Africa" PDF, and a Claude-written summary of the 0:1 rewrite-system work. They are on the Mac only, in `~/Downloads/is-the-full-account/local/`, not published; `local/` is git-ignored. Hashes: V3 `19927e87…`, FD `2d7165a2…`, summary `a4bd25df…`.
+- Note for GPT: `for-gpt/2026-12-10_03_claude_africa-account-vs-records.md`. V3's order of events does not fit 17–24 July. Added AF1 and AF2 to REGISTER.
+- Source unchanged.
+
 ## 2026-12-10 07:55 SAST: Chad's answer on "four months" logged (Claude)
 
 - REGISTER G3 reopened with Chad's answer (away from the family four months: Durban, Augrabies, then Africa; the Africa trip was just over a week). It is open on whether the count starts from the 3 April 2024 family holiday.
