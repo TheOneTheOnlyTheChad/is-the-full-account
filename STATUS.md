@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 09:00 SAST: 0:1 sequence clarified by Chad (Claude)
+
+- REGISTER C2/G1: Chad says IS said "you will help me" at Augrabies, and 0:1 came afterwards at the Bedfordview flat. §6 and §8 need correcting; wording pending. Three sub-questions open. Record lead: earliest dated chat mention of 0:1.
+- Source unchanged.
+
 ## 2026-12-10 08:45 SAST: 0:1 timing conflict logged (Claude)
 
 - REGISTER C2/G1: Chad now says 0:1 came after Augrabies, when IS said the models would help. §6 and §8 say Bedfordview balcony, before Augrabies, asked about at Augrabies. Logged as open.
