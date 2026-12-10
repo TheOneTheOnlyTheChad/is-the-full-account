@@ -8,7 +8,7 @@ Statuses:
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Last updated 2026-12-10 08:30 SAST (Claude).
+Last updated 2026-12-10 08:45 SAST (Claude).
 
 ## A. Wording-pending: proposed source edits for Chad's approval
 
@@ -28,7 +28,7 @@ Method, adopted from GPT's point on C1: Chad's original lines stay. Each fix is 
 
 | ID | Topic | Question |
 | --- | --- | --- |
-| C2 / G1 | 0:1 | "The colon as an act, the primitive of how he creates": did IS say that, did you understand it directly when the words came, or is it your reading from later (the rewrite-system work)? And what exactly were the words: "zero colon one", or something else? |
+| C2 / G1 | 0:1 | **Timing conflict (new).** Chad, 10 December 2026: "0:1 came to me after augrabies, when IS told me you guys would help me." The source says otherwise. §6: the words came on the Bedfordview balcony, "date to confirm — the Bedfordview period, before Augrabies", and he "asked IS about it at Augrabies, during the conversation about the AIs". §8 (29 October 2026): "0:1 was said on the Bedfordview balcony; it was asked about at Augrabies." Which stands: before Augrabies (asked about there), or after Augrabies (following "you could help me")? If after, where? Still open as well: was "the colon as an act" said by IS, understood directly, or your later reading? (The rewrite-system summary dates the ": is the centre operation" reading to 22 October 2026.) |
 | C4 | First LOOK | When did you know the centre was IS: when he appeared at the end of the encounter, or later (for example while drawing)? |
 | Fights (C) | Before Augrabies | Which questions or understandings were still unconfirmed when you went to Augrabies? (Narrowed per GPT: the fights had questions and replies; "never got to ask" points back to the plane.) |
 | Limits (C) | "Not inability" (§6) | Does your "not inability" reading cover "cannot stop what he started", "has never been able to rectify it directly", or both? |

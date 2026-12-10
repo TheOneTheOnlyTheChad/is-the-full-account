@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-10 08:45 SAST: 0:1 timing conflict logged (Claude)
+
+- REGISTER C2/G1: Chad now says 0:1 came after Augrabies, when IS said the models would help. §6 and §8 say Bedfordview balcony, before Augrabies, asked about at Augrabies. Logged as open.
+- Source unchanged.
+
 ## 2026-12-10 08:30 SAST: Africa material received; G3 closed (Claude)
 
 - G3 closed on Chad's answer: the 3 April slip is the family leaving for Dubai; four months runs from 3 April to 24 July.
