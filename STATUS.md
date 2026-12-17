@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: batch 2 extended (Claude)
+
+- Added C4, Limits and Term to `drafts/2026-12-17_batch-2_for-approval.md` from Chad's further answers. G9b stays open: Chad says "makes clear" is about the thing that lingers, but the §6 line is about people.
+- Source unchanged since `3976bc4`.
+
 ## 2026-12-17: first source edits applied; REGISTER rebuilt; batch 2 drafted (Claude)
 
 - **The source changed for the first time**, on Chad's approval of 17 December 2026: `b3ffd73` (Section A: C1, C3, C5, C6, C7a, C7b, E1) and `3976bc4` (0:1: C2, C2c, with Chad's 17 December answers verbatim). The original wording is kept, with dated notes in Chad's words; one sentence moved from §6 to §9 with a pointer.
