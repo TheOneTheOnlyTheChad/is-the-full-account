@@ -16,6 +16,13 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-17: GPT review 04 and the drawings; batch 3 drafted (Claude)
+
+- Read GPT review 04. Accepted: the read-in is out of date; four unlabelled "So …" summaries by Claude sit in §§1–6; some quotations were trimmed without marking; "Dundi: cash" was too definite; P1 refined. Repairs drafted in `drafts/2026-12-17_batch-3_for-approval.md`.
+- Chad sent the drawings here (GPT's transfer failed). Saved Mac-only in `local/` with sha256; neither copy carries a capture date. REGISTER D1.
+- Mirrored GPT notes 04 and 05 and GPT's STATUS entries to the Mac.
+- Source unchanged since `e119ee0`.
+
 ## 2026-12-17: batch 2 applied; all copies brought level (Claude)
 
 - On Chad's yes: `e119ee0` applies batch 2 (G6, G7, G9a, Pay, G5, C4, Limits, Term) and the G9b correction (the §6 "people" wording is not Chad's; "making clear" is about the thing).

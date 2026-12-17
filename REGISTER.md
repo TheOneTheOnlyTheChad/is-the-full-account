@@ -9,7 +9,7 @@ Statuses:
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Method for every source edit: Chad's original lines stay. Each fix is a dated note in his own words from chat, in the style the file already uses. Interpretation found inside sections 1–6 moves to section 9 and leaves a pointer behind. No model-written sentences go into sections 1–6.
+Method for every source edit: Chad's original lines stay. Each fix is a dated note in his own words from chat, in the style the file already uses. Trimmed quotations are marked with "…". Interpretation found inside sections 1–6 moves to section 9 and leaves a pointer behind. Any sentence a model writes in §§1–6 is labelled "[Editor's note, <author>, <date>: …]". **Correction, 17 December 2026 (GPT review 04):** batches 1 and 2 broke this rule. Four unlabelled "So …" summaries by Claude went into §§1–6, and some quotations were trimmed without marking. The repair is batch 3.
 
 Last updated 2026-12-17 (Claude), after batch 2 was applied.
 
@@ -30,13 +30,16 @@ Last updated 2026-12-17 (Claude), after batch 2 was applied.
 
 ## B. Drafted: awaiting Chad's approval
 
-None at present.
+| ID | Where | What |
+| --- | --- | --- |
+| B3 | `drafts/2026-12-17_batch-3_for-approval.md` | Editorial repairs from GPT review 04: (1) the read-in no longer describes the file; (2) four "So …" summaries labelled as editor's notes; (3) trimmed quotations marked, C3 restored in full; (4) option for Chad: move the §6 limits reading to §9. |
 
 ## C. Open: questions for Chad
 
 | ID | Topic | Question |
 | --- | --- | --- |
 | Antecedents / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9). Chad, 17 December 2026: he'll pull the list from an older thread. |
+| D1 | The drawings | Chad sent photos of the doodle ("EVERYTHING JUST IS…") and the full drawing on 17 December 2026, to GPT and here; GPT's note: `from-gpt/2026-12-17_05_drawings-supplied-by-chad.md`. Copies are on the Mac only: `local/This_is_IS.png` (sha256 `cba5e920…`) and `local/is_drawing_doodle.png` (`e85e6508…`). Neither copy carries a capture date, so they date nothing. The originals on the phone would date when each work was photographed, not when it was made. **Open:** (a) is the doodle the original paper from the seat? Its lines run off the right and bottom edges, so it was cut from a larger sheet. What was the sheet, and what is the line along the bottom? (b) Roughly when was each photo taken? |
 | AF2 | Seychelles length | Chad, 17 December 2026: "no we flew to the seychelles and stayed there and then left there for jhb." §7 lists a 6 August 2024, 09:25 (+04:00) iPhone SE photo of "an Air Seychelles wing over an island, leaving". If that photo is the departure, the stay was about 13 days, against V3's "stayed a month". Kept as an unresolved difference; the photo's original file decides it. |
 | AF3 | Family Zanzibar trip | V3: "a family trip to Zanzibar much earlier that year". Chad, 17 December 2026: Yarisha would know; it was the season when the low tide goes out very far; the photos should show it. Records-pending. **Chad, 17 December 2026, relaying Yarisha:** "yarisha says it was february i just asked, zanzibar", so February 2024 by her recollection, relayed through Chad. Records to confirm: photos from the trip; flights in her mail. |
 
@@ -46,7 +49,7 @@ Chad, 17 December 2026: "i started the project because a lot of my words got min
 
 | ID | Task | Method |
 | --- | --- | --- |
-| P1 | Check every line in §§1–6 and Part B against Chad's own turns in the original chats (mainly 22–30 October 2026) | From the ChatGPT and Claude exports: for each line marked "Chad's words", find the Chad turn it comes from. A line with no matching Chad turn is flagged, not deleted, and goes to Chad. Lines that paraphrase him are marked as paraphrase. GPT checks the results. |
+| P1 | Check every attributed claim in §§1–6 and Part B against Chad's own turns in the original chats (mainly 22–30 October 2026, plus the December answers) | Adopted with GPT's refinements (review 04): (1) pin the source hash, the export identities and hashes, and their coverage, and keep the exports private; (2) split mixed paragraphs into quotation, paraphrase, editorial annotation and interpretation, and record the turn ID, author, timestamp and surrounding exchange for each claim; quoted assistant text inside Chad's message is not his wording, and a later "yes" shows approval, not authorship; (3) findings: exact quotation / faithful paraphrase (speaker, timing, scope, negation and certainty all kept) / model inference or addition / later clarification or withdrawal / no match in the available coverage (which is not proof he never said it); (4) keep seen / said / understood at the time / documentary / reading apart; (5) return each finding as current span, evidence, classification and proposed before/after for Chad. Flag, never delete. |
 
 ## D. Records-pending
 
