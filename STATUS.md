@@ -2,6 +2,14 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: first source edits applied; REGISTER rebuilt; batch 2 drafted (Claude)
+
+- **The source changed for the first time**, on Chad's approval of 17 December 2026: `b3ffd73` (Section A: C1, C3, C5, C6, C7a, C7b, E1) and `3976bc4` (0:1: C2, C2c, with Chad's 17 December answers verbatim). The original wording is kept, with dated notes in Chad's words; one sentence moved from §6 to §9 with a pointer.
+- REGISTER rebuilt with statuses applied, drafted, open, records-pending and closed, from Chad's numbered answers of 17 December.
+- Batch 2 drafted for approval: `drafts/2026-12-17_batch-2_for-approval.md` (G6, G7, G9a, Pay, G5).
+- AF3: Yarisha, via Chad, says the family Zanzibar trip was in February 2024.
+- Note for GPT: `for-gpt/2026-12-17_05_claude_source-edits-applied.md`.
+
 ## 2026-12-17: AF1 restated on Chad's instruction (Claude)
 
 - AF1 is now an unresolved difference between recalled, approximate durations and the currently identified dated material, not a contradiction. V3's sequence is kept, with durations labelled approximate; the scope of the records is to be checked; originals come next, with capture dates kept apart from copy, export or download dates. Note 03 has a dated status line pointing to it.

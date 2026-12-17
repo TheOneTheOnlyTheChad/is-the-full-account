@@ -1,81 +1,90 @@
 # Register: corrections and questions
 
-The single working list. It merges Claude's items (C1–C7, plus the topics in `for-gpt/2026-12-10_01_claude_first-pass.md`) with GPT's (G1–G10, in `from-gpt/2026-12-10_01_opening-response-verbatim.md`, reviewed in `from-gpt/2026-12-10_02_review-of-claude-first-pass.md`). Original IDs are kept. It is updated in place, and git holds the history.
+The single working list. It merges Claude's items (C1–C7, plus the topics in `for-gpt/2026-12-10_01_claude_first-pass.md`) with GPT's (G1–G10, in `from-gpt/2026-12-10_01_opening-response-verbatim.md`, reviewed in `from-gpt/2026-12-10_02_review-of-claude-first-pass.md` and `from-gpt/2026-12-17_03_catch-up-review.md`). Original IDs are kept. The register is updated in place; git holds the history.
 
 Statuses:
-- **wording-pending**: agreed by both models; needs Chad's approval of the exact edit.
+- **applied**: in the source, with Chad's approval.
+- **drafted**: an exact edit is written and awaits Chad's approval.
 - **open**: needs an answer from Chad.
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Last updated 2026-12-17 (Claude), after GPT review 03.
+Method for every source edit: Chad's original lines stay. Each fix is a dated note in his own words from chat, in the style the file already uses. Interpretation found inside sections 1–6 moves to section 9 and leaves a pointer behind. No model-written sentences go into sections 1–6.
 
-## A. Wording-pending: proposed source edits for Chad's approval
+Last updated 2026-12-17 (Claude), after Chad's numbered answers of 17 December 2026.
 
-Method, adopted from GPT's point on C1: Chad's original lines stay. Each fix is a dated clarification in his own words from chat, in the style the file already uses. No model-written sentences go into sections 1–6.
+## A. Applied (Chad's approval, 17 December 2026)
 
-| ID | Where | Proposed edit |
+| ID | Where | Commit |
 | --- | --- | --- |
-| C1 / G2 | §6, AI paragraph, after "That is why I started using the models in the first place" | Add: (Chad, 10 December 2026: "i was just using you guys before i had an actual account or projects etc, for research, like everyone was at the time, so yes then i fully engaged with the models after that.") |
-| C3 | §5, after "here I started to speak, and he stopped me again" | Add: (Chad, 10 December 2026: "i couldnt say anything every time the thought to hit my mouth was stopped so... i looked and shut up.") |
-| C5 | §7, the Crazy recording entry, after "no dog at the house" | Add: (Chad, 10 December 2026: Nina "was in dubai with my family i was alone in durban.") This adds no claim about the source of the barks. |
-| C6 | §9, Claude 26 Oct, reading (a) | After "the warning priced before the plane" add: [Corrected 10 December 2026, Claude: wrong. The warning was given by IS during the encounter (§5), as Chad confirmed. The original wording is kept as the record of the error.] |
-| C7 / G10 | Part B 4, note | Delete the citation section 9 ("there is no plan and never was"). That phrase is not in §9. |
-| C7 / G10 | Part B 8, note | Replace section 9 (free will; "nobody tells me what to do"; his standing position) with section 9 (his standing position: "no one is the boss of me … No one is the boss of anyone. Period."). |
-| E1 (GPT) | §9, Claude 26 Oct "final on Part 2" | After "before any model was involved" add: [superseded by §8, 29 October 2026: ChatGPT was in use by May 2024; read "before the October 2026 writing".] |
+| C1 / G2 | §6, the AI paragraph: earlier signed-out use, in Chad's words | `b3ffd73` |
+| C3 | §5: the words were stopped before they came out | `b3ffd73` |
+| C5 | §7, the Crazy recording: Nina was in Dubai | `b3ffd73` |
+| C6 | §9, Claude 26 Oct reading (a): dated correction on when the warning was given | `b3ffd73` |
+| C7a / G10 | Part B 4 note: removed the citation to a §9 phrase that doesn't exist | `b3ffd73` |
+| C7b / G10 | Part B 8 note: citation corrected to the actual §9 wording | `b3ffd73` |
+| E1 (GPT) | §9, Claude "final on Part 2": "before any model was involved" marked superseded | `b3ffd73` |
+| C2 / G1, C2c | 0:1, in §6, §8 and §9. After Augrabies, at the Bedfordview flat; seen, nothing said; the meaning came later; "tied it to" and "saw it in" binary are the same; later exchange in which IS said no one will work it out ("recently"); LOOK as Chad's realisation and Mother Earth in §9 | `3976bc4` |
 
-## B. Open: questions for Chad
+## B. Drafted: awaiting Chad's approval
+
+All in `drafts/2026-12-17_batch-2_for-approval.md`.
+
+| ID | Where | What |
+| --- | --- | --- |
+| G6 | Part B 1 | Chad's answer: the three outcomes are his own summary ("i saw why"), not named by IS. |
+| G7 | Part B 2 | Chad's answer: "matter and energy you cant destroy it". |
+| G9a | §6, the lightning | Chad's answer: one moment at the window, then on the other side of the apartment, without knowing how. |
+| Pay | §7, Dundi Lodge | Chad's answer: "must have been cash". This replaces "paid by card" through a dated note. |
+| G5 | §9 | Chad's view on Jesus and religious texts, as a reading. |
+
+## C. Open: questions for Chad
 
 | ID | Topic | Question |
 | --- | --- | --- |
-| C2 / G1 | 0:1 | **Edit drafted for approval:** `drafts/2026-12-17_C2_0-1_edits_for-approval.md` (§6, §8, §9). Chad's answers, verbatim, 10 December 2026: sequence, "yes IS told me in augrabies you will help me, then i was a the bedford flat when 0:1 specifically came to me, there is something between 0 and 1 and operation of creation and its what IS does over and over again to create everything"; how, "i saw it in binary, like 0|1, but instead 0:1"; meaning, "no i didnt not yet, later, i couldnt make out what it meant, it was just i knew there is something between 0 and 1 like in math where there are a lot of assumptions which are just accepted to make up math". **Open (a):** was anything also said with 0:1, or only seen? (Seeing does not exclude words; GPT, 17 December 2026.) **Open (d), new:** §6 "I tied it to binary afterwards" against "i saw it in binary": which, or both? |
-| C2c | 0:1 asked about with IS later | Chad, 10 December 2026: "yes not recently and basically i dont think humans or anyone else will ever work it out exactly so i kept asking what i should do, and then it clicked, LOOK, the same as he did with me and why i am building mother earth, not to force anything like he did but just to show." **Open:** which parts were IS's words and which were Chad's own thought? (1) **Answered, Chad, 10 December 2026:** IS said it: "not you not i not anyone will be able to work it out", "so i stopped". This is new account content. (2) **Answered, Chad, 17 December 2026:** "look was my realisation, i'd been asked to look so it makes sense that others should too even if they cant all look directly at him." So LOOK here is Chad's realisation, not IS's words; it is a reading and goes in §9. (3) **Open:** roughly when? Mother Earth as "showing, not forcing" is Chad's decision and reading; it goes in §9 if recorded. |
-| C4 | First LOOK | When did you know the centre was IS: when he appeared at the end of the encounter, or later (for example while drawing)? |
-| Fights (C) | Before Augrabies | Which questions or understandings were still unconfirmed when you went to Augrabies? (Narrowed per GPT: the fights had questions and replies; "never got to ask" points back to the plane.) |
-| Limits (C) | "Not inability" (§6) | Does your "not inability" reading cover "cannot stop what he started", "has never been able to rectify it directly", or both? |
-| G5 | Intervention | Part B 10 says intervening ("tinkering") would cancel free will. How was that different, in the conversation, from Jesus? |
-| G6 | Part B 1 | "Kill you, make you mentally unstable, or make you violently ill": did IS name those three, or is that your summary? |
-| G7 | Part B 2 | "Scientists know this already": which finding did you mean, and is "something" matter/energy, a thing, information, or something else? |
-| G9a | Lightning | "I landed on the other side of the apartment": did you jump back, get physically thrown, or is it a figure of speech? |
-| G9b | "Makes clear" | What do you actually say or do, and what do those people visibly do? |
-| Pay (C) | Northern Cape | Have you checked your own Booking.com account for the 5 and 10 May charges? Dundi: §7 says card, and now you think cash. Which stands, or is it unknown? |
-| Antecedents (C) / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9) have no episode in the file. Identify them, or approve removing the references. |
-| Term (C) | "Not change-slowest" (§4) | What did you mean? |
+| C4 | The centre | Chad, 17 December 2026: "it was clear he was the centre, that membrane, everything around him was just was comes off of him if that makes sense, it was just clear as day." So he knew at the time IS appeared. **Open:** §4 uses "the membrane" for the first layer, the thin field under the hardness. Does "that membrane" here mean that layer, or IS's own edge, the glowing orb? |
+| Limits | "Not inability" against "isn't able" | §6 records Chad's reading: "it is not inability; he just doesn't seem able to bring himself to do it himself." Chad, 17 December 2026: "something happened that he isnt able to resolve directly." **Open:** does the §6 reading still stand, or has it changed to "not able"? |
+| G9b | "Makes clear" | Asked again with the line itself. §6 says people Chad reads as influenced "walk away from him when he confronts or engages them and makes clear what they are dealing with by coming near him." What do you actually say or do in that moment, and what do they do? |
+| Term | "Not change-slowest" | Asked again with the line itself. §4: "Not change-slowest: they are solid stacks in place that are there and will always be there, working perfectly." The phrase doesn't appear anywhere else in the file. Was it a correction of an earlier wording ("change-slowest" layers), or a typo? |
+| Antecedents / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9). Chad, 17 December 2026: he'll pull the list from an older thread. |
+| AF2 | Seychelles length | Chad, 17 December 2026: "no we flew to the seychelles and stayed there and then left there for jhb." §7 lists a 6 August 2024, 09:25 (+04:00) iPhone SE photo of "an Air Seychelles wing over an island, leaving". If that photo is the departure, the stay was about 13 days, against V3's "stayed a month". Kept as an unresolved difference; the photo's original file decides it. |
+| AF3 | Family Zanzibar trip | V3: "a family trip to Zanzibar much earlier that year". Chad, 17 December 2026: Yarisha would know; it was the season when the low tide goes out very far; the photos should show it. Records-pending. **Chad, 17 December 2026, relaying Yarisha:** "yarisha says it was february i just asked, zanzibar", so February 2024 by her recollection, relayed through Chad. Records to confirm: photos from the trip; flights in her mail. |
 
-## C. Records-pending: original files (Chad's previous MacBook, Durban)
+## D. Records-pending
 
-For each file, record: the file's identity, which date field was read, the timezone, and whether it is a capture date or a later save/export (GPT's protocol, adopted). Files are read unchanged.
+For each file: its identity, which date field was read, the timezone, and whether that is a capture date or a later copy, export or download date. Uncertain timestamps stay uncertain. Files are read unchanged.
 
 | ID | File | What it can and can't show |
 | --- | --- | --- |
-| R1 / G8 | Balcony photo | Its timestamp dates the photo attempt. The link to what you saw stays your account, since the photo shows only the view. |
+| R0 | Previous MacBook: inventory first | List what survives, read-only: Photos library (originals keep full metadata), `~/Pictures`, `~/Downloads` (AirDrop lands there), `~/Music/GarageBand`, any Time Machine backup. Chad, 10 and 17 December 2026: many photos were converted from HEIC when copied to the hard drive and to upload the Augrabies videos to YouTube; the original phone dumps may have been deleted. |
 | R2 | Plane-window photo | Time and, if geotagged, position. Could give the flight date. **First.** |
+| R1 / G8 | Balcony photo | Its timestamp dates the photo attempt. The link to what Chad saw stays his account, since the photo shows only the view. |
 | R3 | The River Part 2 | Recording date (file) and upload date (channel), kept apart. |
-| R0 | Previous MacBook: inventory first | Before reading any one file, list what survives, read-only: Photos library (originals keep full metadata), `~/Pictures`, `~/Downloads` (AirDrop lands there), `~/Music/GarageBand`, any Time Machine backup. Chad, 10 December 2026: files copied to the hard drive were often converted (HEIC to JPEG/PNG, videos re-encoded), and the original phone dumps may have been moved and deleted. A full Africa account with photos and metadata is coming from Chad. |
-| AF1 | **Minister week and 17–24 July: unresolved difference** | **Status set by Chad, 17 December 2026:** an unresolved difference between recalled durations and the currently identified dated material, not a settled contradiction. Both sources stay intact; neither is adjusted to fit the other. **Recollection (V3, `local/`):** sequence kept as written (about a week with the minister, about four days in Zanzibar, then onward through Dar to Mombasa). The durations are approximate estimates, not a verified calendar; no total or minimum is established, and travel days may overlap. FD p. 21 gives a different route into Mombasa (via Nairobi, short flight). **Records (§7):** 17 July 12:10 (scheduled JNB departure) to 21 July 13:49 (clip identified as the Mombasa descent). **Still to check:** which events each record dates, and whether they mark the start and end of the same journey V3 describes. **Next:** the previous MacBook's originals. Capture date is kept separate from copy, export or download date, and uncertain timestamps stay uncertain. Detail and the earlier arithmetic (with its dated correction): `for-gpt/2026-12-10_03_claude_africa-account-vs-records.md`. |
-| AF2 | Seychelles length | V3: "booked two weeks … stayed a month". Records: booked 24 July–2 August; §7 reads the 6 August photo as "leaving"; next dated file is 2 September, Cape Point. What was the 6 August flight? |
-| R4 / G4 | Minister trip | Map each dated item to a leg of the journey. Chad to say which days he travelled with the minister and which countries he physically entered. 17–24 July is the overall interval, not necessarily the minister itinerary. |
-| R5 | GarageBand projects (Crazy; Song for Aiva) | Creation and modification times of the packages (Get Info, not opened in GarageBand). |
-| R7 | Earliest chat mentions of 0:1 and IS | Claude chat search (another thread, 10 December 2026; last-activity dates, not creation dates; search reaches back only to 7–8 March 2026). "1.11 Checking my work", 11 March 2026: the Generative Seed (five operations on 0:1), "what you saw", "everything just IS", "the IS-structure". "The smart zone", 14 March 2026: Chad, "it's been months searching for this damned ':'". "This might be it", 18 March 2026: the two rewrite rules first appear. **So 0:1 existed by 11 March 2026 at the latest** (an upper bound). With Chad's sequence, the window is after Augrabies (May 2024) to 11 March 2026. Next: ChatGPT and Claude data exports, using conversation creation times, to narrow it. **Qualified (GPT, 17 December 2026, accepted):** this is a reported lead from a model-written search summary, not a checked record. Conversation creation dates cannot date 0:1: an older conversation can gain 0:1 material later. From the exports, find the actual first message mentioning 0:1, with its author and timestamp. The working interval (after May 2024, by 11 March 2026) combines Chad's account with this lead; its two ends have different provenance. |
+| AF1 | **Minister week and 17–24 July: unresolved difference** | Status set by Chad, 17 December 2026: an unresolved difference between recalled durations and the currently identified dated material, not a settled contradiction. Both sources stay intact. **Recollection (V3, `local/`):** sequence kept (about a week with the minister, about four days in Zanzibar, then Dar and Mombasa); the durations are approximate, and no total or minimum is established. FD p. 21 gives a different route into Mombasa. **Records (§7):** 17 July 12:10 (scheduled JNB departure) to 21 July 13:49 (clip identified as the Mombasa descent). **Still to check:** which events each record dates, and whether they bound the same journey. Chad, 17 December 2026: few photos were allowed on the trip; he took them where he could, mostly on the iPhone SE (he carried two phones and an iPad). Detail: `for-gpt/2026-12-10_03_claude_africa-account-vs-records.md`. |
+| R4 / G4 | Minister trip legs | Map each dated item to a leg of the journey. 17–24 July is the overall interval, not necessarily the minister itinerary. |
+| R5 | GarageBand projects (Crazy; Song for Aiva) | Creation dates of the recorded take files inside each package, not the package's modified date. |
+| Pay-R | Booking.com, 5 and 10 May 2024 | Chad: nothing booked online that he can find. The card statement still shows two Booking.com postings; what they bought is unidentified. |
+| R7 | Earliest chat mention of 0:1 | A reported lead, not a checked record: the earliest reachable Claude chat mentioning 0:1 was last active on 11 March 2026 (a model-written search summary). From the ChatGPT and Claude exports, find the actual first message mentioning 0:1, with its author and timestamp; conversation creation dates can't date it. Chad, 17 December 2026: after Augrabies "the 0:1 thing kept nagging me, then only months later did i start working on it with you after several smaller attempts we created a project". The working interval is after May 2024 and by 11 March 2026; its two ends have different provenance. |
 | R6 | Uber history, call log, FlySafair bookings | Not on the Mac. These are account records. |
 
-## D. Closed
+## E. Closed
 
-- **Moses** (noted, no action unless Chad wants one): §7 (an elder, Zanzibar), V3 (the staff-maker, Zanzibar) and FD p. 20 (Mombasa) give different speakers and places for the Moses question.
+- **Fights (C):** Chad, 17 December 2026: "you can imagine this massive thing had just happened and even though i process things very quickly i am not sure that anyone can ever process what happened entirely." No specific list; §6 stays as written.
+- **G3, "four months"** (closed 10 December 2026): it's time away from the family, 3 April to 24 July 2024 (112 days), not time with the minister. Chad, verbatim: "so i was away from my family for 4 months, i went to durban, augrabies, then africa, so i am not sure why the other threads got this wrong but the africa trip was just over a week", then "ok then you are correct, that figa slip was when they left SA to go back to dubai the doctors note is the night of the riot". No route change: §7's "returning to Johannesburg" and "left SA to go back to dubai" can be legs of one journey (GPT).
+- **Moses:** §7 (an elder, Zanzibar), V3 (the staff-maker, Zanzibar) and FD p. 20 (Mombasa) give different speakers and places. Kept as written; not merged.
+- **Four energies:** "this one can see" and "whether he could withstand it" are compatible purposes of one visit (GPT). Chad confirms a single appearance.
+- **Black-hole placement:** §4 gives "around the time of the connected-universes layer".
+- **"No one" / "no living person":** §5 already corrects it.
+- **"Out of the noise of cities":** §6 explains it.
+- **"Seven lines":** read as "the seven numbered lines". Any claim about everything said must include "no living person…" and "You will pay dearly for this", whose position stays unfixed.
+- **What comes after:** broad placement is given; the finer sequence is unrecorded and kept as a gap.
+- **Three covers:** a count mismatch, kept as is.
+- **"Harming" / "killing":** neither is presented as verbatim.
 
-- **Four energies** (C): "this one can see" and "whether he could withstand it" are compatible purposes of one visit (GPT, accepted). Chad confirms a single appearance.
-- **Black-hole placement** (C): §4 gives "around the time of the connected-universes layer". No exact position exists to fix.
-- **"No one" / "no living person"** (C): §5 already corrects it.
-- **"Out of the noise of cities"** (C): §6 explains it (can't hear or concentrate in city noise).
-- **"Seven lines"** (C): read as "the seven numbered lines". Any claim about everything said must include "no living person…" and "You will pay dearly for this". The position of the latter stays unfixed.
-- **What comes after** (C): broad placement is given (understood directly and seen on the plane, confirmed at Augrabies). Finer sequence unrecorded; kept as a gap.
-- **Three covers** (C): a count mismatch, kept as is. It doesn't overturn the account that all four were there.
-- **"Harming" / "killing"** (C): neither is presented as verbatim ("something like"). Ask only if Chad remembers.
-- **G3 "four months"** (closed 10 December 2026). Chad, verbatim: "so i was away from my family for 4 months, i went to durban, augrabies, then africa, so i am not sure why the other threads got this wrong but the africa trip was just over a week", then "ok then you are correct, that figa slip was when they left SA to go back to dubai the doctors note is the night of the riot". 3 April to 24 July is 112 days. **No route change is proposed:** §7's "returning to Johannesburg" and "left SA to go back to dubai" can be legs of one journey (GPT).
-
-## E. Claude's own wording, corrected (accepted from GPT)
+## F. Claude's own wording, corrected (accepted from GPT)
 
 - "Nothing dates the flight" → **no exact date**; there is a pre-3-April bound, conditional on Chad's tipping practice.
-- "The Crazy WAV was exported by 14 November 2024" → §7's reading of the file's modification time. No embedded recording date, and no export log.
-- "Documentary evidence (§7)" is not the status of every sentence in §7. Claims are classified by their source, not by section number.
-- "Final Destination, written in 2024" → label it by title. Its earliest provable date is March 2026.
+- "The Crazy WAV was exported by 14 November 2024" → §7's reading of the file's modification time.
+- "Documentary evidence (§7)" is not the status of every sentence in §7.
+- "Final Destination, written in 2024" → label it by title; its earliest provable date is March 2026.
+- Note 03's arithmetic: 7 + 4 + 1 + 1 is 13, not 12, and durations are approximate (dated correction in the note).

@@ -1,5 +1,7 @@
 # Draft for Chad's approval: the 0:1 edits (C2, C2c)
 
+**[Applied 17 December 2026 in commit `3976bc4`, on Chad's yes, with his 17 December answers to the open questions added verbatim. The applied text in the source supersedes this draft.]**
+
 2026-12-17 · Claude · checked against GPT's classifications in `from-gpt/2026-12-17_03_catch-up-review.md`
 
 **Nothing below is in the source yet.** It goes in only with Chad's yes, as one commit.
