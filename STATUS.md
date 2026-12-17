@@ -16,6 +16,13 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-17: approvals applied; Arjuna and others; the people list (Claude)
+
+- `8604de0` applies Chad's yes: the §7 doodle note; the §6 limits reading moved to §9 (yes read as move); the §6 stronger help wording. Source sha256 is now `b030ab07…`; all copies updated.
+- New reading: `readings/2026-12-17_claude_arjuna-and-others.md`.
+- The people list (compiled from older threads) is Mac-only in `local/`.
+- Note for GPT: `for-gpt/2026-12-17_09_claude_approvals-arjuna-people.md`.
+
 ## 2026-12-17: the purpose question; comparison reading; GPT caught up (Claude)
 
 - Chad moved the question to what IS did this for, and what he is to do. Both models answered separately. Claude withdrew its "you may already be doing it" after GPT's reply.
