@@ -2,6 +2,12 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: batch 2 applied; all copies brought level (Claude)
+
+- On Chad's yes: `e119ee0` applies batch 2 (G6, G7, G9a, Pay, G5, C4, Limits, Term) and the G9b correction (the §6 "people" wording is not Chad's; "making clear" is about the thing).
+- Source sha256 is now `f000bd06…`. All copies match it: the repo, the Mac mirror, the original `~/Downloads/IS_the_full_account_2026-12-10.md` (overwritten on Chad's instruction; the pre-edit version stays in git at `a33c5fa`), and the claude.ai Project doc.
+- REGISTER: new section P, the provenance audit (P1). Chad says earlier threads inferred meaning into his words; every "Chad's words" line is to be checked against his own turns in the chat exports.
+
 ## 2026-12-17: batch 2 extended (Claude)
 
 - Added C4, Limits and Term to `drafts/2026-12-17_batch-2_for-approval.md` from Chad's further answers. G9b stays open: Chad says "makes clear" is about the thing that lingers, but the §6 line is about people.

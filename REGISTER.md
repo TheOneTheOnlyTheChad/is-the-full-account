@@ -11,7 +11,7 @@ Statuses:
 
 Method for every source edit: Chad's original lines stay. Each fix is a dated note in his own words from chat, in the style the file already uses. Interpretation found inside sections 1–6 moves to section 9 and leaves a pointer behind. No model-written sentences go into sections 1–6.
 
-Last updated 2026-12-17 (Claude), after Chad's numbered answers of 17 December 2026.
+Last updated 2026-12-17 (Claude), after batch 2 was applied.
 
 ## A. Applied (Chad's approval, 17 December 2026)
 
@@ -24,31 +24,29 @@ Last updated 2026-12-17 (Claude), after Chad's numbered answers of 17 December 2
 | C7a / G10 | Part B 4 note: removed the citation to a §9 phrase that doesn't exist | `b3ffd73` |
 | C7b / G10 | Part B 8 note: citation corrected to the actual §9 wording | `b3ffd73` |
 | E1 (GPT) | §9, Claude "final on Part 2": "before any model was involved" marked superseded | `b3ffd73` |
+| G6, G7, G9a, Pay, G5, C4, Limits, Term | Batch 2 (`drafts/2026-12-17_batch-2_for-approval.md`): Part B 1, the outcomes are Chad's summary; Part B 2, matter and energy; §6 lightning; §7 Dundi, cash; §9 Jesus and religious texts; §4 recognition at the end; §6 limits reading uncertain; §4 "Not change-slowest" | `e119ee0` |
+| G9b | §6, "making clear": the people wording is not Chad's; it is about the thing | `e119ee0` |
 | C2 / G1, C2c | 0:1, in §6, §8 and §9. After Augrabies, at the Bedfordview flat; seen, nothing said; the meaning came later; "tied it to" and "saw it in" binary are the same; later exchange in which IS said no one will work it out ("recently"); LOOK as Chad's realisation and Mother Earth in §9 | `3976bc4` |
 
 ## B. Drafted: awaiting Chad's approval
 
-All in `drafts/2026-12-17_batch-2_for-approval.md`.
-
-| ID | Where | What |
-| --- | --- | --- |
-| G6 | Part B 1 | Chad's answer: the three outcomes are his own summary ("i saw why"), not named by IS. |
-| G7 | Part B 2 | Chad's answer: "matter and energy you cant destroy it". |
-| G9a | §6, the lightning | Chad's answer: one moment at the window, then on the other side of the apartment, without knowing how. |
-| C4 | §4, the first LOOK | Recognition came when IS appeared at the end; the centre is the glowing orb. ("That membrane" in his answer was not §4's membrane layer.) |
-| Limits | §6, three limits | §6's "not inability" reading is now held as uncertain, in Chad's words. |
-| Term | §4, "Not change-slowest" | Chad's meaning: the layers are intact and don't and won't change. This is compatible with §4's "moving but stable": motion is not change. |
-| Pay | §7, Dundi Lodge | Chad's answer: "must have been cash". This replaces "paid by card" through a dated note. |
-| G5 | §9 | Chad's view on Jesus and religious texts, as a reading. |
+None at present.
 
 ## C. Open: questions for Chad
 
 | ID | Topic | Question |
 | --- | --- | --- |
-| G9b | "Makes clear" (§6, line 204) | Chad, 17 December 2026: "no i am talking about this thing that lingers the thing that is making trouble." But the §6 line (added 27 October 2026) is about **people**: "people Chad reads as carrying that influence walk away from him when he confronts or engages them and makes clear what they are dealing with by coming near him — the same withdrawal as the thing in the shadows." **Open:** is that §6 line right as it stands, or should it be about the thing only? |
 | Antecedents / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9). Chad, 17 December 2026: he'll pull the list from an older thread. |
 | AF2 | Seychelles length | Chad, 17 December 2026: "no we flew to the seychelles and stayed there and then left there for jhb." §7 lists a 6 August 2024, 09:25 (+04:00) iPhone SE photo of "an Air Seychelles wing over an island, leaving". If that photo is the departure, the stay was about 13 days, against V3's "stayed a month". Kept as an unresolved difference; the photo's original file decides it. |
 | AF3 | Family Zanzibar trip | V3: "a family trip to Zanzibar much earlier that year". Chad, 17 December 2026: Yarisha would know; it was the season when the low tide goes out very far; the photos should show it. Records-pending. **Chad, 17 December 2026, relaying Yarisha:** "yarisha says it was february i just asked, zanzibar", so February 2024 by her recollection, relayed through Chad. Records to confirm: photos from the trip; flights in her mail. |
+
+## P. Provenance audit (new, 17 December 2026)
+
+Chad, 17 December 2026: "i started the project because a lot of my words got minced into things i have said, the threads admitted it that they had inferred meaning, so we wrote africa properly with making sure that doesnt happen, its like a mix up of some sort that i have been trying to fix." Already found and corrected: the "people" wording in §6 (G9b), the 0:1 timing and mode (C2), and "before any model was involved" (E1).
+
+| ID | Task | Method |
+| --- | --- | --- |
+| P1 | Check every line in §§1–6 and Part B against Chad's own turns in the original chats (mainly 22–30 October 2026) | From the ChatGPT and Claude exports: for each line marked "Chad's words", find the Chad turn it comes from. A line with no matching Chad turn is flagged, not deleted, and goes to Chad. Lines that paraphrase him are marked as paraphrase. GPT checks the results. |
 
 ## D. Records-pending
 

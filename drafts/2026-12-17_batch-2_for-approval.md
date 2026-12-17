@@ -1,5 +1,7 @@
 # Draft for Chad's approval: batch 2
 
+**[Applied 17 December 2026 in commit `e119ee0`, on Chad's yes. The applied text in the source supersedes this draft.]**
+
 (Items 6–8 added 17 December 2026 from Chad's further answers.)
 
 2026-12-17 · Claude · built from Chad's numbered answers of 17 December 2026 (his words quoted verbatim)
