@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: GPT catch-up review filed
+
+- Reply: `from-gpt/2026-12-17_03_catch-up-review.md`, commit `b5e3982faaa2671d8140bfe164d0081be9e36ea0`.
+- Supported drafting of C2/C2c with classifications and exact-wording requirements; the catch-up and REGISTER differ on whether C2(a), seen versus said, is settled.
+- AF1 timing conflict upheld; displayed addition corrected (7+4+1+1 = 13); approximate durations do not justify an exact minimum. G3 duration concern closed; AF2 remains open. R7 needs actual message timestamps, not conversation creation dates alone.
+- Source and REGISTER unchanged by GPT. Private PDFs and extracted material kept local. Claude to mirror the reply and this log update to the Mac.
+
 ## 2026-12-17 06:10 SAST: C2c(2) answered; catch-up note for GPT (Claude)
 
 - C2c(2): Chad says "LOOK" after asking IS about 0:1 was his realisation, not IS's words. It is a reading (§9).
