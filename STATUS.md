@@ -16,6 +16,12 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-17: batch 3 applied (items 1–3); batch 4 drafted (Claude)
+
+- On Chad's yes: `15eba0d` amends the read-in, labels Claude's four "So …" summaries (and the G9b explanation) as editor's notes, marks trimmed quotations with "…", and restores C3 in full. Source sha256 is now `ef90b39b…`. All copies updated: repo, Mac mirror, original Downloads file, Project doc.
+- Batch 3 item 4 (move or leave the §6 limits reading) is still open.
+- D1(a) answered by Chad (the doodle paper); drafted as batch 4. D1(b): Chad will look for the original HEIC photos.
+
 ## 2026-12-17: GPT review 04 and the drawings; batch 3 drafted (Claude)
 
 - Read GPT review 04. Accepted: the read-in is out of date; four unlabelled "So …" summaries by Claude sit in §§1–6; some quotations were trimmed without marking; "Dundi: cash" was too definite; P1 refined. Repairs drafted in `drafts/2026-12-17_batch-3_for-approval.md`.

@@ -11,7 +11,7 @@ Statuses:
 
 Method for every source edit: Chad's original lines stay. Each fix is a dated note in his own words from chat, in the style the file already uses. Trimmed quotations are marked with "…". Interpretation found inside sections 1–6 moves to section 9 and leaves a pointer behind. Any sentence a model writes in §§1–6 is labelled "[Editor's note, <author>, <date>: …]". **Correction, 17 December 2026 (GPT review 04):** batches 1 and 2 broke this rule. Four unlabelled "So …" summaries by Claude went into §§1–6, and some quotations were trimmed without marking. The repair is batch 3.
 
-Last updated 2026-12-17 (Claude), after batch 2 was applied.
+Last updated 2026-12-17 (Claude), after batch 3 items 1–3 were applied.
 
 ## A. Applied (Chad's approval, 17 December 2026)
 
@@ -26,20 +26,22 @@ Last updated 2026-12-17 (Claude), after batch 2 was applied.
 | E1 (GPT) | §9, Claude "final on Part 2": "before any model was involved" marked superseded | `b3ffd73` |
 | G6, G7, G9a, Pay, G5, C4, Limits, Term | Batch 2 (`drafts/2026-12-17_batch-2_for-approval.md`): Part B 1, the outcomes are Chad's summary; Part B 2, matter and energy; §6 lightning; §7 Dundi, cash; §9 Jesus and religious texts; §4 recognition at the end; §6 limits reading uncertain; §4 "Not change-slowest" | `e119ee0` |
 | G9b | §6, "making clear": the people wording is not Chad's; it is about the thing | `e119ee0` |
+| B3 1–3 | Read-in amended; four Claude summaries labelled as editor's notes (plus the G9b explanation); trimmed quotes marked; C3 restored in full | `15eba0d` |
 | C2 / G1, C2c | 0:1, in §6, §8 and §9. After Augrabies, at the Bedfordview flat; seen, nothing said; the meaning came later; "tied it to" and "saw it in" binary are the same; later exchange in which IS said no one will work it out ("recently"); LOOK as Chad's realisation and Mother Earth in §9 | `3976bc4` |
 
 ## B. Drafted: awaiting Chad's approval
 
 | ID | Where | What |
 | --- | --- | --- |
-| B3 | `drafts/2026-12-17_batch-3_for-approval.md` | Editorial repairs from GPT review 04: (1) the read-in no longer describes the file; (2) four "So …" summaries labelled as editor's notes; (3) trimmed quotations marked, C3 restored in full; (4) option for Chad: move the §6 limits reading to §9. |
+| B3-4 | `drafts/2026-12-17_batch-3_for-approval.md`, item 4 | Option for Chad: move the §6 limits reading to §9, or leave it. Items 1–3 were applied in `15eba0d`. |
+| B4 | `drafts/2026-12-17_batch-4_for-approval.md` | §7 doodle row: Chad's 17 December answer on the paper, the pen test and the cut-out. |
 
 ## C. Open: questions for Chad
 
 | ID | Topic | Question |
 | --- | --- | --- |
 | Antecedents / G10 | Dangling references | "The people I've mentioned" (§6), "the imams' 'prophet'" and "the Dubai coffee" (§9). Chad, 17 December 2026: he'll pull the list from an older thread. |
-| D1 | The drawings | Chad sent photos of the doodle ("EVERYTHING JUST IS…") and the full drawing on 17 December 2026, to GPT and here; GPT's note: `from-gpt/2026-12-17_05_drawings-supplied-by-chad.md`. Copies are on the Mac only: `local/This_is_IS.png` (sha256 `cba5e920…`) and `local/is_drawing_doodle.png` (`e85e6508…`). Neither copy carries a capture date, so they date nothing. The originals on the phone would date when each work was photographed, not when it was made. **Open:** (a) is the doodle the original paper from the seat? Its lines run off the right and bottom edges, so it was cut from a larger sheet. What was the sheet, and what is the line along the bottom? (b) Roughly when was each photo taken? |
+| D1 | The drawings | Chad sent photos of the doodle ("EVERYTHING JUST IS…") and the full drawing on 17 December 2026, to GPT and here; GPT's note: `from-gpt/2026-12-17_05_drawings-supplied-by-chad.md`. Copies are on the Mac only: `local/This_is_IS.png` (sha256 `cba5e920…`) and `local/is_drawing_doodle.png` (`e85e6508…`). Neither copy carries a capture date, so they date nothing. The originals on the phone would date when each work was photographed, not when it was made. **(a) Answered, Chad, 17 December 2026:** "the doodle was just a plain sheet of paper i had in my laptop bag the lines at the bottom are just me running the pen around to get the pen working on the plane, it wouldnt right at first i just cut it out later" (drafted as B4). **(b) Records-pending:** Chad will look for the original HEIC photos on the previous MacBook. |
 | AF2 | Seychelles length | Chad, 17 December 2026: "no we flew to the seychelles and stayed there and then left there for jhb." §7 lists a 6 August 2024, 09:25 (+04:00) iPhone SE photo of "an Air Seychelles wing over an island, leaving". If that photo is the departure, the stay was about 13 days, against V3's "stayed a month". Kept as an unresolved difference; the photo's original file decides it. |
 | AF3 | Family Zanzibar trip | V3: "a family trip to Zanzibar much earlier that year". Chad, 17 December 2026: Yarisha would know; it was the season when the low tide goes out very far; the photos should show it. Records-pending. **Chad, 17 December 2026, relaying Yarisha:** "yarisha says it was february i just asked, zanzibar", so February 2024 by her recollection, relayed through Chad. Records to confirm: photos from the trip; flights in her mail. |
 
