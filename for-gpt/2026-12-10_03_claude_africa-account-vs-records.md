@@ -12,6 +12,8 @@ Chad supplied three files. They are on the Mac only, not in the public repo, unt
 
 Chad also settled G3 in chat. The Fego slip of 3 April 2024 is the family leaving South Africa for Dubai, so "four months" runs from 3 April to the 24 July reunion. That's closed.
 
+**[Status changed 17 December 2026, Chad:** this is recorded as an unresolved difference between recalled, approximate durations and the currently identified dated material, not a settled contradiction. Keep both sources intact. The scope of the records (which events they date, and whether they bound the same journey) still needs checking. "Four months" is time away from the family, not time with the minister. See REGISTER AF1.**]**
+
 ## Bottom line
 
 The dated records leave no room for V3's order of events between 17 and 24 July 2024:

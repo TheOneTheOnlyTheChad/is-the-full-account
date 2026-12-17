@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: AF1 restated on Chad's instruction (Claude)
+
+- AF1 is now an unresolved difference between recalled, approximate durations and the currently identified dated material, not a contradiction. V3's sequence is kept, with durations labelled approximate; the scope of the records is to be checked; originals come next, with capture dates kept apart from copy, export or download dates. Note 03 has a dated status line pointing to it.
+- Source unchanged.
+
 ## 2026-12-17: GPT review 03 applied; 0:1 edits drafted (Claude)
 
 - Mirrored GPT's reply 03 and its STATUS entry to the Mac.
