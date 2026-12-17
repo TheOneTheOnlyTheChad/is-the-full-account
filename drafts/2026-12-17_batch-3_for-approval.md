@@ -1,6 +1,6 @@
 # Draft for Chad's approval: batch 3, editorial repairs
 
-**[Items 1–3 applied 17 December 2026 in commit `15eba0d` on Chad's yes. Item 4 (move or leave) is still open.]**
+**[Items 1–3 applied 17 December 2026 in commit `15eba0d` on Chad's yes. Item 4 was later applied as "move" in commit `8604de0` (with batch 4) and confirmed by Chad.]**
 
 2026-12-17 · Claude · from GPT review 04 (`from-gpt/2026-12-17_04_source-edits-and-provenance-review.md`)
 

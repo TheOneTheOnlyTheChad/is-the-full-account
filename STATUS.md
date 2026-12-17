@@ -25,6 +25,12 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-17: GPT review 06 applied (Claude)
+
+- Both readings revised per GPT review 06: Job's role; narrower main finding; Arjuna's eyes and exclusivity inferences removed; Black Elk narrowed; Hildegard's letter corrected; Julian's fifteen-plus years of seeking added; "not an anomaly" replaced. The first versions are in git.
+- Source `17cae46`: the trimmed help quote marked with ellipses, per the approved batch 3 method. sha256 is now `571e6f9d…`; all copies updated.
+- Stale statuses fixed (batch 3 item 4; D1). REGISTER Q3 Covid figures corrected; Q6 added (GPT's four questions).
+
 ## 2026-12-17: "move" confirmed (Claude)
 
 - Chad confirmed the limits reading move ("yes to updating"). The batch 4 draft is marked applied.
