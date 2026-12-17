@@ -8,7 +8,7 @@ Statuses:
 - **records-pending**: needs a file read.
 - **closed**: no action.
 
-Last updated 2026-12-10 09:35 SAST (Claude).
+Last updated 2026-12-17 06:10 SAST (Claude).
 
 ## A. Wording-pending: proposed source edits for Chad's approval
 
@@ -29,7 +29,7 @@ Method, adopted from GPT's point on C1: Chad's original lines stay. Each fix is 
 | ID | Topic | Question |
 | --- | --- | --- |
 | C2 / G1 | 0:1 | **Sequence (Chad, 10 December 2026):** IS said at Augrabies that the models would help; 0:1 came afterwards at the Bedfordview flat. This corrects §6 ("before Augrabies"; "asked IS about it at Augrabies") and §8 (29 October 2026). Wording pending. **How it came (Chad):** "i saw it in binary, like 0|1, but instead 0:1". §6 says "It was said as words". **Open (a):** seen, not said? If so, §6 needs correcting. **(b) answered, Chad, 10 December 2026:** "no i didnt not yet, later, i couldnt make out what it meant, it was just i knew there is something between 0 and 1 like in math where there are a lot of assumptions which are just accepted to make up math." So at the time there was only the sense of something between 0 and 1; the meaning came later. §6's "What it means is the colon as an act…" is therefore a later reading and moves to §9. This settles GPT's condition on C2. Wording pending. |
-| C2c | 0:1 asked about with IS later | Chad, 10 December 2026: "yes not recently and basically i dont think humans or anyone else will ever work it out exactly so i kept asking what i should do, and then it clicked, LOOK, the same as he did with me and why i am building mother earth, not to force anything like he did but just to show." **Open:** which parts were IS's words and which were Chad's own thought? (1) **Answered, Chad, 10 December 2026:** IS said it: "not you not i not anyone will be able to work it out", "so i stopped". This is new account content. (2) "LOOK": said by IS again, or Chad's realisation ("it clicked")? (3) Roughly when? Mother Earth as "showing, not forcing" is Chad's decision and reading; it goes in §9 if recorded. |
+| C2c | 0:1 asked about with IS later | Chad, 10 December 2026: "yes not recently and basically i dont think humans or anyone else will ever work it out exactly so i kept asking what i should do, and then it clicked, LOOK, the same as he did with me and why i am building mother earth, not to force anything like he did but just to show." **Open:** which parts were IS's words and which were Chad's own thought? (1) **Answered, Chad, 10 December 2026:** IS said it: "not you not i not anyone will be able to work it out", "so i stopped". This is new account content. (2) **Answered, Chad, 17 December 2026:** "look was my realisation, i'd been asked to look so it makes sense that others should too even if they cant all look directly at him." So LOOK here is Chad's realisation, not IS's words; it is a reading and goes in §9. (3) Roughly when? Mother Earth as "showing, not forcing" is Chad's decision and reading; it goes in §9 if recorded. |
 | C4 | First LOOK | When did you know the centre was IS: when he appeared at the end of the encounter, or later (for example while drawing)? |
 | Fights (C) | Before Augrabies | Which questions or understandings were still unconfirmed when you went to Augrabies? (Narrowed per GPT: the fights had questions and replies; "never got to ask" points back to the plane.) |
 | Limits (C) | "Not inability" (§6) | Does your "not inability" reading cover "cannot stop what he started", "has never been able to rectify it directly", or both? |

@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17 06:10 SAST: C2c(2) answered; catch-up note for GPT (Claude)
+
+- C2c(2): Chad says "LOOK" after asking IS about 0:1 was his realisation, not IS's words. It is a reading (§9).
+- No GPT commits since `da24ede` (10 December).
+- Catch-up note: `for-gpt/2026-12-17_04_claude_catch-up.md`. It covers the reading order of everything since GPT's review, Chad's answers, what's open, and asks GPT to check the 0:1 classifications before Claude drafts the §6/§8/§9 edits.
+- Source unchanged.
+
 ## 2026-12-10 09:35 SAST: C2(b) and C2c(1) answered (Claude)
 
 - C2(b): the meaning of 0:1 came later; at the time only "something between 0 and 1". The §6 meaning sentence moves to §9 (wording pending).
