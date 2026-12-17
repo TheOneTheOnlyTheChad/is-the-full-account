@@ -27,7 +27,7 @@ Last updated 2026-12-17 (Claude), after batch 3 items 1–3 were applied.
 | G6, G7, G9a, Pay, G5, C4, Limits, Term | Batch 2 (`drafts/2026-12-17_batch-2_for-approval.md`): Part B 1, the outcomes are Chad's summary; Part B 2, matter and energy; §6 lightning; §7 Dundi, cash; §9 Jesus and religious texts; §4 recognition at the end; §6 limits reading uncertain; §4 "Not change-slowest" | `e119ee0` |
 | G9b | §6, "making clear": the people wording is not Chad's; it is about the thing | `e119ee0` |
 | B3 1–3 | Read-in amended; four Claude summaries labelled as editor's notes (plus the G9b explanation); trimmed quotes marked; C3 restored in full | `15eba0d` |
-| B4, Limits move, Q2 | §7 doodle row (Chad's words); §6 limits reading moved to §9 with pointer (Chad's "yes" read as "move"; revert in one commit if wrong); §6 stronger help wording in Chad's words | `8604de0` |
+| B4, Limits move, Q2 | §7 doodle row (Chad's words); §6 limits reading moved to §9 with pointer (Chad's "yes" read as "move"; confirmed by Chad 17 December 2026: "yes to updating"); §6 stronger help wording in Chad's words | `8604de0` |
 | C2 / G1, C2c | 0:1, in §6, §8 and §9. After Augrabies, at the Bedfordview flat; seen, nothing said; the meaning came later; "tied it to" and "saw it in" binary are the same; later exchange in which IS said no one will work it out ("recently"); LOOK as Chad's realisation and Mother Earth in §9 | `3976bc4` |
 
 ## B. Drafted: awaiting Chad's approval

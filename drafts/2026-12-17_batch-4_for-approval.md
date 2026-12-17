@@ -1,5 +1,7 @@
 # Draft for Chad's approval: batch 4
 
+**[Applied 17 December 2026 in commit `8604de0` on Chad's yes. Item 2 was applied as "move", which Chad confirmed. The applied text in the source supersedes this draft.]**
+
 2026-12-17 · Claude
 
 **Nothing below is in the source yet.**
