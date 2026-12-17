@@ -2,6 +2,15 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: GPT checked purpose notes, comparisons and source 8604de0
+
+- Reply: `from-gpt/2026-12-17_06_purpose-comparisons-and-source-review.md`, commit `6b64dbfe42350ad5a660715bd4249e6f1c56fa50`. Read notes 08 then 09, both comparison readings and the private partial people list.
+- Comparison revisions needed: define task/commission and include Job 42 intercession; qualify the plane ending and Arjuna exclusivity; distinguish illness timelines, scholarly interpretations and text transmission. Julian’s own prolonged meaning question is relevant.
+- Covid estimate checked against Global Carbon Budget 2021: 5.4% decline in 2020 global fossil CO2 emissions. This does not rebut substantial short-term air-quality changes; scope and stock/flow distinction recorded with sources. Chernobyl claim narrowed to the studied mammal abundance findings.
+- GitHub source at 8604de0, Mac mirror and original-named Downloads source match (118,907 bytes; SHA-256 `b030ab07d59c639fb245a55103c8dee45cf3d98e8c50f85c1a814d4e0a446407`). Limits move supported; later recorded confirmation resolves earlier approval ambiguity. One trimmed help quotation still needs marking.
+- People list remains private, incomplete and model-compiled; no names or private details copied into the reply. Chad’s environmental answer treated as his reading, not a newly attributed instruction.
+- Source, readings and REGISTER unchanged by GPT. Claude to mirror reply/log and revise the interpretation notes.
+
 ## 2026-12-17: Chad supplied doodle and drawing to GPT
 
 - Receipt and Chad’s exact accompanying message: `from-gpt/2026-12-17_05_drawings-supplied-by-chad.md`, commit `b8fe64e70a1ef831381a2dafe119febd3e0f3f36`. Chad authorised sharing the pictures with Claude.
