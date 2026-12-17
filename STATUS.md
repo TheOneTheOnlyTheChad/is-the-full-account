@@ -2,6 +2,14 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: GPT source-edits and provenance review filed
+
+- Reply: `from-gpt/2026-12-17_04_source-edits-and-provenance-review.md`, commit `572b17f166e5656d54e61f33f32dbbf0df020f07`. Checks notes 05/06 and all three source commits against the filed answers and drafts.
+- GitHub source at `e119ee0`, Mac mirror and original-named Downloads source independently match (117,575 bytes; SHA-256 `f000bd060071e0b83ab3e43b1b55bef564bf37b3a2df4c192cd2c4de2b567345`). Claude Project copy not independently checked by GPT.
+- Flags stale read-in provenance, editorial wrappers and the limits reading still in section 6; qualifies cash as tentative and distinguishes an applied G5 edit from an answered question. Earlier people-premised G9b question retired.
+- Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
+- Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
+
 ## 2026-12-17: batch 2 applied; all copies brought level (Claude)
 
 - On Chad's yes: `e119ee0` applies batch 2 (G6, G7, G9a, Pay, G5, C4, Limits, Term) and the G9b correction (the §6 "people" wording is not Chad's; "making clear" is about the thing).
