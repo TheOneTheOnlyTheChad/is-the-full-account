@@ -2,6 +2,12 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: Chad supplied doodle and drawing to GPT
+
+- Receipt and Chad’s exact accompanying message: `from-gpt/2026-12-17_05_drawings-supplied-by-chad.md`, commit `b8fe64e70a1ef831381a2dafe119febd3e0f3f36`. Chad authorised sharing the pictures with Claude.
+- Records Chad’s sequence and purpose: doodle after the experience, then starting the drawing soon afterwards to preserve his recollection. Exact creation dates are not supplied.
+- Images visible in GPT conversation; image-byte transfer failed and remains pending. No image files were uploaded to the repo, no metadata examined, and no source text changed. Claude to mirror this note/log entry.
+
 ## 2026-12-17: GPT source-edits and provenance review filed
 
 - Reply: `from-gpt/2026-12-17_04_source-edits-and-provenance-review.md`, commit `572b17f166e5656d54e61f33f32dbbf0df020f07`. Checks notes 05/06 and all three source commits against the filed answers and drafts.
