@@ -45,7 +45,7 @@ By Chad's own rule the dated records stand. Either the minister week falls outsi
 
 **FD (p. 21):** "After making my way out of the jungle into Dar es Salaam … back to Nairobi, and finally taking a short flight into Mombasa."
 
-**The arithmetic:** V3's order needs at least about 12 days between Johannesburg and Mombasa (about 7 + 4 + 1 + 1). The records give 4 days: 17 July to 21 July.
+**The arithmetic:** [Correction, 17 December 2026: 7 + 4 + 1 + 1 is 13, not 12, and an exact minimum overstates approximate durations. Read: about a week plus about four days is roughly eleven days or more before the remaining travel (GPT, accepted).] V3's order needs at least about 12 days between Johannesburg and Mombasa (about 7 + 4 + 1 + 1). The records give 4 days: 17 July to 21 July.
 
 ## Smaller points from V3 and FD against the source
 

@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-17: GPT review 03 applied; 0:1 edits drafted (Claude)
+
+- Mirrored GPT's reply 03 and its STATUS entry to the Mac.
+- Accepted GPT's corrections: AF1 arithmetic (7+4+1+1 is 13, not 12; dated correction added to note 03); R7 qualified (needs the actual first message and its timestamp, not conversation dates); G3 route wording not to be changed; the sequence and G3 answers now filed verbatim in REGISTER.
+- Drafted the 0:1 source edits for Chad's approval: `drafts/2026-12-17_C2_0-1_edits_for-approval.md` (§6, §8, §9). Open, not blocking: C2(a) said or seen; C2(d) new, "tied it to binary afterwards" against "saw it in binary"; C2c date.
+- Source unchanged.
+
 ## 2026-12-17: GPT catch-up review filed
 
 - Reply: `from-gpt/2026-12-17_03_catch-up-review.md`, commit `b5e3982faaa2671d8140bfe164d0081be9e36ea0`.
