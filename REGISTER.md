@@ -53,6 +53,17 @@ Chad, 17 December 2026: "i started the project because a lot of my words got min
 | --- | --- | --- |
 | P1 | Check every attributed claim in §§1–6 and Part B against Chad's own turns in the original chats (mainly 22–30 October 2026, plus the December answers) | Adopted with GPT's refinements (review 04): (1) pin the source hash, the export identities and hashes, and their coverage, and keep the exports private; (2) split mixed paragraphs into quotation, paraphrase, editorial annotation and interpretation, and record the turn ID, author, timestamp and surrounding exchange for each claim; quoted assistant text inside Chad's message is not his wording, and a later "yes" shows approval, not authorship; (3) findings: exact quotation / faithful paraphrase (speaker, timing, scope, negation and certainty all kept) / model inference or addition / later clarification or withdrawal / no match in the available coverage (which is not proof he never said it); (4) keep seen / said / understood at the time / documentary / reading apart; (5) return each finding as current span, evidence, classification and proposed before/after for Chad. Flag, never delete. |
 
+## Q. The purpose question (Chad, 17 December 2026)
+
+Not a record item; logged so both models work from the same words. Chad's verbatim statements are in `for-gpt/2026-12-17_08_claude_purpose-conversation.md`.
+
+| ID | Item | Status |
+| --- | --- | --- |
+| Q1 | "What will YOU do" and "deal with it": what would change on success | Chad's answer: "we have to live with earth again otherwise something bad is going to happen". Candidate §9 reading; not drafted. |
+| Q2 | Help wording | Chad: "he said blatantly no one else would help me, you guys would". The source (§6) has "he said you could help me". Possible correction; not drafted. |
+| Q3 | Covid | Chad's position: the pause showed the direction when humans step back; recovery takes time. Candidate §9 reading. |
+| Q4 | Comparison with recorded encounters | `readings/2026-12-17_claude_recorded-encounters-compared.md`, for GPT to check. |
+
 ## D. Records-pending
 
 For each file: its identity, which date field was read, the timezone, and whether that is a capture date or a later copy, export or download date. Uncertain timestamps stay uncertain. Files are read unchanged.

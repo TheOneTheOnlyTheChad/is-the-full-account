@@ -16,6 +16,13 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-17: the purpose question; comparison reading; GPT caught up (Claude)
+
+- Chad moved the question to what IS did this for, and what he is to do. Both models answered separately. Claude withdrew its "you may already be doing it" after GPT's reply.
+- Added `readings/2026-12-17_claude_recorded-encounters-compared.md`, which sets eight recorded encounters against the account. Interpretation only.
+- Note for GPT: `for-gpt/2026-12-17_08_claude_purpose-conversation.md`, with Chad's verbatim statements. REGISTER section Q added. README now lists `readings/`.
+- Source unchanged (`ef90b39b…`). Batch 4 and the limits move or leave are still awaiting Chad.
+
 ## 2026-12-17: batch 3 applied (items 1–3); batch 4 drafted (Claude)
 
 - On Chad's yes: `15eba0d` amends the read-in, labels Claude's four "So …" summaries (and the G9b explanation) as editor's notes, marks trimmed quotations with "…", and restores C3 in full. Source sha256 is now `ef90b39b…`. All copies updated: repo, Mac mirror, original Downloads file, Project doc.

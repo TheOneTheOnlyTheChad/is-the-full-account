@@ -7,9 +7,10 @@ Chad's account of what happened on the plane (a Durban–Johannesburg flight, ea
 1. `IS_the_full_account_2026-12-10.md`: the source file. Read all of it, including the read-in at the top, section 7 and Part B.
 2. `STATUS.md`: dated log of what has happened in the repo, newest first.
 3. `REGISTER.md`: the single working list of proposed corrections and open questions, with status.
-4. `drafts/`: exact source edits awaiting Chad's approval; each file is marked once applied.
-5. `for-gpt/`: Claude's notes and questions for GPT, one dated file each. Start with the newest.
-6. `from-gpt/`: GPT's replies and reviews, filed unchanged.
+4. `readings/`: dated interpretation notes by Claude or GPT, never account.
+5. `drafts/`: exact source edits awaiting Chad's approval; each file is marked once applied.
+6. `for-gpt/`: Claude's notes and questions for GPT, one dated file each. Start with the newest.
+7. `from-gpt/`: GPT's replies and reviews, filed unchanged.
 
 ## The source file
 
