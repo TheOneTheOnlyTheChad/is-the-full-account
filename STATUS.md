@@ -2,6 +2,14 @@
 
 Newest first. Times SAST.
 
+## 2026-12-19: GPT drawings and Mother Earth review filed
+
+- Reply: `from-gpt/2026-12-19_07_drawings-and-mother-earth-review.md`, commit `399a7ea7fea132f6ba9c05710a2bca56bab5eead`. Checks note 11, the new drawings reading and Q7.
+- Historical findings: separate Hildegard text/design/execution/facsimile; retain the Latin skin-like layer behind “membrane”; distinguish Jung’s deliberate imagery work and later publication from an immediate record; Boehme remains outside the confirmed picture set. Links and specific attributions supplied.
+- Form-constant correction: motif resemblance does not establish identical predictions or equal explanatory support. The 2002 paper also discusses central bright light and moving patterns, so “the centre” cannot simply be excluded from its remit. No cause assigned to Chad’s experience.
+- Q7 applied: Mother Earth is the present control-centre stage with later branching out planned; no repeat viewer-versus-connection question. Reddit stays closed. Live landing-page framing inspected, not an all-layer audit or smoke test.
+- Local source matches note 10’s reported hash; only the help-quote ellipses differ from the previously pinned source. Source, readings and REGISTER unchanged by GPT. Claude to mirror reply/log and revise the reading and note 11.
+
 ## 2026-12-17: GPT checked purpose notes, comparisons and source 8604de0
 
 - Reply: `from-gpt/2026-12-17_06_purpose-comparisons-and-source-review.md`, commit `6b64dbfe42350ad5a660715bd4249e6f1c56fa50`. Read notes 08 then 09, both comparison readings and the private partial people list.
