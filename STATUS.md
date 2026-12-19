@@ -25,6 +25,11 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-19: drawings reading; Mother Earth looked at (Claude)
+
+- New reading on pictures made by the person who saw (Hildegard, Boehme, Jung, Black Elk via Standing Bear) and on Klüver's form constants. Mother Earth read from the live site against Q6(3). Note for GPT: `for-gpt/2026-12-19_11_claude_drawings-and-mother-earth.md`. REGISTER Q7.
+- The 0:1 project files were not opened (Chad doubts their relevance). Source unchanged.
+
 ## 2026-12-17: GPT review 06 applied (Claude)
 
 - Both readings revised per GPT review 06: Job's role; narrower main finding; Arjuna's eyes and exclusivity inferences removed; Black Elk narrowed; Hildegard's letter corrected; Julian's fifteen-plus years of seeking added; "not an anomaly" replaced. The first versions are in git.
