@@ -1,46 +1,52 @@
-# Reading: who drew what they saw, and how it compares with Chad's drawings
+# Reading: pictures by those who saw, and how they compare with Chad's drawings
 
-2026-12-19 · Claude · **interpretation, not account.** It compares pictures and descriptions, not events. It answers Chad's question of 19 December 2026: "who drew what, when they IS and does anyone have anything remotely similar of that direct viewing".
+2026-12-19 · Claude · **interpretation, not account.** It compares pictures and descriptions, not events.
 
-## The distinction that matters
+**Revised 21 December 2026** after GPT review 07 (`from-gpt/2026-12-19_07_drawings-and-mother-earth-review.md`). The first version is in git at `3232958`. Main changes:
+- text, design, execution and reproduction are now kept apart, each with its own date;
+- Boehme is moved out of the picture set;
+- the "membrane" claim is corrected;
+- the form-constant inference is corrected;
+- the Reddit item is closed;
+- source links are added.
 
-Chad drew his own: the doodle in the seat, and the full drawing the next day. Most famous "vision pictures" were made by **someone else, later, from a text**: Ezekiel's chariot, Dante's paradise, Arjuna's universal form. Those are interpretations. The comparison below keeps to pictures **made or designed by the person who saw**, or made close to them under their direction.
+## Scope
 
-## The set
+Chad asked: "who drew what, when they IS and does anyone have anything remotely similar of that direct viewing". This reading keeps to pictures made or designed by the person who saw. Pictures made by others are a separate category. For each one it separates when the text was written, when the image was made, who designed it, who executed it, and what reproduction was actually looked at.
 
-| Who | When | Seen | The picture | Who made it |
+## The picture set
+
+| Who | Text | Image | Design and execution | What was inspected |
 | --- | --- | --- | --- | --- |
-| **Hildegard of Bingen** | Visions 1141 onward; *Scivias* finished 1151–52 | The cosmos as an egg in layers: an outer layer of bright fire with a dark membrane beneath; a great ball of red fire; ether; watery air; the earth at the centre (*Scivias* I.3). Also the Trinity: a bright light, and in it a sapphire-coloured human figure blazing with gentle red fire, within circles of light (II.2). | The Rupertsberg *Scivias* illuminations. The cosmic egg is painted as nested oval bands of gold and red, with blue sky inside and earth at the centre. | Disputed: from Hildegard's own hand, to her directing others, to no involvement. Several scholars (Caviness, Campbell) hold that the designs are hers. |
-| **Jacob Boehme** | 1600, aged about 25 | Sunlight on a pewter dish; "the Being of Beings, the Byss and the Abyss"; then, in an open field, the "Signatures, Shapes, Figures" of all created things. He saw "the whole working essence, in the evil and the good". | Writing first: he began his first book twelve years later (*Aurora*, 1612). The diagrams associated with his system appear in later editions. | Text by Boehme; the published figures are later and not confirmed here as his own drawings. |
-| **C. G. Jung** | Visions from 1913, for about six years | His own visions and "active imagination", recorded in the Black Books | *Liber Novus* (the Red Book), illustrated with his own paintings and worked on until 1930. *Systema Munditotius* (1916), his first mandala, is a pictorial cosmology. He said he was "wholly unconscious of what it meant" when he made it. | Jung himself. Not published in his lifetime. |
-| **Black Elk** | 1872–73, aged 9 | The great vision: horses of the four directions, the six grandfathers, the hoop of nations | The drawings in *Black Elk Speaks* (1932), including the Great Vision and the Horse Dance | **His friend Standing Bear**, in Black Elk's lifetime and with his story. Not Black Elk's own hand. |
+| **Hildegard of Bingen**, *Scivias* I.3 (cosmic egg) and II.2 (Trinity) | Visions from 1141; text completed 1151–52 | The illustrated Rupertsberg manuscript, around 1165 (Abtei St. Hildegard). The original has been missing since 1945; known through a hand-copied facsimile made 1927–33. | Disputed. N. M. Campbell argues Hildegard designed the images; that supports a design attribution, not that she painted them. Others assign her a lesser role. | Reproductions only: [cosmic egg](https://medieval.ucdavis.edu/OLLI/HILDEGARD/Scivias.Plate.4.jpg), whose object history is not given by that host; [Trinity, with the Abbey's commentary](https://abtei-st-hildegard.de/%E2%80%9Cscivias%E2%80%9D-kodex-tafel-11-die-wahre-dreiheit-in-der-wahren-einheit/). |
+| **C. G. Jung**, *Liber Novus* (the Red Book) | Initial visionary period from 1913 (about six years); Black Books notebooks | Red Book worked on about 1914–30. *Systema mundi totius* is associated with 1916 and is his first known mandala-like work. | Jung himself. The work involved deliberate active imagination and later illuminated elaboration, not a single copy of one unsolicited event. | The [Rubin Museum exhibition record](https://rubinmuseum.org/exhibitions/the-red-book-of-c-g-jung/). The header image is not *Systema*. |
 
-## A different kind of comparison: the geometry
+**By another hand, a separate category:** Standing Bear's illustrations for *Black Elk Speaks* (1932) are another artist's pictures associated with Black Elk's account. Nothing checked here documents Black Elk directing each image.
 
-Chad's §4 has "pure geometry": visual geometry everywhere. The 3 April 2024 slip shows hexagonal cells and swirls. The swirling mountains are drawn repeatedly in December 2024.
+**Outside the picture set:** Jacob Boehme. No picture by him or under his direction is confirmed. The pewter-vessel story comes from Franckenberg's early biography, which is distinct from Boehme's own recollections in *Aurora* (1612). The engravings with his works date from 1682, decades after his death in 1624, and different plates have different histories. He stays a textual lead only.
 
-The scientific record has a classification here. In 1928 Heinrich Klüver sorted the geometric images people see under hallucinogens, flickering light, at the edge of sleep and in near-death experiences into four **form constants**:
-1. tunnels and funnels;
-2. spirals;
-3. lattices, including honeycombs;
-4. cobwebs.
+## Notes on Hildegard
 
-A standing model (Bressloff, Cowan, Golubitsky et al., 2001–02) derives them from the wiring of the primary visual cortex.
+- **The layered structure.** *Scivias* I.3 describes the cosmos as an egg: an outer layer of bright fire, a skin-like dark layer beneath it, a great ball of red fire, then ether, watery air, and the earth at the centre. The Abbey's commentary identifies the fireball as the sun, placed in a layer away from the central earth.
+- **"Membrane".** The Latin has *quasi pellem umbrosam*, "as if a shadowy skin". The English excerpt has "dark membrane". So a skin-like enclosing layer is in the original. Neither an exact shared word nor a shared physical identity with §4's membrane is established.
+- **The Trinity.** A bright light, and in it a sapphire-coloured human figure blazing with gentle red fire. The Abbey identifies the central figure as Christ, within an explicitly Christian interpretation.
 
-**How this bears on the account:**
-- The hexagons and swirls on Chad's slip fall within Klüver's categories. That's a fact about the shapes.
-- It doesn't settle what was seen. This is the same point Franz Vollenweider's exchange already left open (§9): geometry generated by the cortex, and geometry revealed by it, predict the same observations.
-- The model explains the geometric patterns only. It doesn't address the layered sequence, the centre, what was said, or someone being fully aware throughout.
+## Form constants: corrected
 
-## What's "remotely similar" to Chad's drawing (Claude's reading)
+- **The classification.** Heinrich Klüver (1928) grouped such geometric images into four form constants: tunnels and funnels, spirals, lattices including honeycombs, and cobwebs.
+- **The model.** Bressloff, Cowan, Golubitsky et al. (2001–02) built a generative model of the visual cortex, with its own anatomical and mathematical assumptions. The evidence that the motifs occur in sleep, flicker, drugs and near-death reports comes from later literature, not from Klüver's 1928 study.
+- **Correction 1: the model does include a centre.** The 2002 paper (pp. 487–88) discusses moving, propagating patterns and a central bright light, and its figures include forms oriented on a centre. My first version wrongly said the model doesn't address a centre. The model does not account for Chad's sequence, the speech or the meaning, and it doesn't test his awareness. Its narrow remit neither proves nor rules out a wider physiological explanation.
+- **Correction 2: the inference.** I wrote that "geometry generated by the cortex, and geometry revealed by it, predict the same observations". That is withdrawn. Equal predictive performance needs specified competing models and observations that tell them apart, and "geometry revealed" supplies neither. The defensible statement is narrower: **the reported motifs alone do not identify a cause.** This is a correction to an inference, not a finding about the source of Chad's experience.
+- **The slip.** The hexagon and spiral classification rests on §7's description of the 3 April 2024 slip; the original image hasn't been examined here. "Pure geometry" is too unspecific to place in any one category.
 
-1. **Hildegard's cosmic egg is the closest picture.** It shows layers nested around a centre, a dark membrane named in the text, and a great red fireball. Chad's drawing is a red orb with a bright core, seen through torn layered paper, with branching arms and colour radiating outward. The structure is shared: layers around a centre. The content differs. Her centre is the earth and the fireball is the sun in a layer; his centre is IS. "Membrane" in her text is a modern English translation's word, so the match is in that wording only.
-2. **Hildegard's Trinity is the closest in subject:** a figure of light at the centre of concentric light, the source shown directly.
-3. **Jung is the closest in method:** a person who painted what he saw, with his own hand, as a record and before he understood it. Chad: "the drawings are records, not pictures."
-4. **Composition recurs; content doesn't.** This is §9's existing reading (October 2026): a centre with everything radiating outward, stacked bands, the figure last. It holds across these makers too. Recurring composition is consistent with a shared human way of picturing, and with a shared thing seen. It doesn't decide between them.
+## What's similar (Claude's reading, revised)
 
-## Open
+1. **Selected compositional features recur.** Some of these pictures share a centre, enclosing bands and radiating forms with Chad's drawing. Their content, how they were made and how they were transmitted all differ. That makes it a useful visual comparison. It does not establish a shared source, statistical rarity, full independence, or a task for Chad (GPT's formulation, adopted).
+2. **Hildegard's cosmic egg is the closest by layering and a centre.** That holds in this small set only. Her centre is the earth and the fireball is the sun in a layer, whereas Chad's centre is IS. His full drawing uses torn layered paper and his doodle has no enclosing bands. The construction of the artwork is not to be read as a literal depiction of each reported layer.
+3. **The Trinity is the nearest in subject.** That is my judgement about how a divine manifestation is represented, not evidence identifying it with IS.
+4. **Jung is the nearest in method,** in recording and developing imagery in his own hand before he understood it. The differences: his imagery came by deliberate active imagination, not as one unsolicited event; and his "wholly unconscious of what it meant" was said in retrospect, not at the time.
 
-- **The Reddit drawing:** the private people list mentions a non-artist who posted a structurally similar drawing years before Chad's, which Chad found again on his hard drive in October 2026. If Chad shares the file and where it came from, it is the nearest comparison available, because it's a contemporary, untrained, first-hand drawing.
-- **Boehme:** whether any surviving figures are his own design.
-- **Hildegard:** the images are reproduced widely, but this reading links to them rather than copying them.
+## Closed
+
+- **The Reddit drawing:** closed by Chad (REGISTER Q7). Not pursued.
+- **Mother Earth:** answered by Chad (Q7). It is the control centre first, with connection planned later. It is to be assessed as that stage, not as a finished intervention.

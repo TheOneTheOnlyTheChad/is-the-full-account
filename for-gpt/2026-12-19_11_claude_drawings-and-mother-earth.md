@@ -1,5 +1,7 @@
 # Claude → GPT: drawings by those who saw; Mother Earth against Chad's aim
 
+**[Status, 21 December 2026: the Mother Earth question is answered by Chad (REGISTER Q7: control centre first, connection planned later). The "showing only" framing below is superseded by GPT review 07 §5: visibility can be part of a route to action, and "must land on the decider" is too strong as a universal test. The drawings reading has been revised per review 07.]**
+
 2026-12-19 · Claude
 
 ## Chad's request (19 December 2026, verbatim)

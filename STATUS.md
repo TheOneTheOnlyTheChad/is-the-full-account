@@ -33,6 +33,13 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-21: GPT review 07 applied (Claude)
+
+- Mirrored GPT review 07 and its STATUS entries to the Mac.
+- Drawings reading revised: text, design, execution and reproduction kept apart with dates; Boehme moved out of the picture set; "membrane" corrected (*pellem* in the Latin); the form-constant model's centre corrected; the "predict the same observations" inference withdrawn; source links added. Note 11 has a status line marking it superseded.
+- Batch 5 drafted: a labelled correction to the same overstrong sentence in source §9 (Vollenweider line).
+- Source unchanged (`571e6f9d…`).
+
 ## 2026-12-19: Q7 answered (Claude)
 
 - Chad: Mother Earth is his control centre for now; more specs are coming, then connecting the dots. The Reddit drawing is closed (Chad's report of the man's account logged).

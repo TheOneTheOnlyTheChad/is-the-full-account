@@ -32,7 +32,9 @@ Last updated 2026-12-17 (Claude), after batch 3 items 1–3 were applied.
 
 ## B. Drafted: awaiting Chad's approval
 
-None at present.
+| ID | Where | What |
+| --- | --- | --- |
+| B5 | `drafts/2026-12-21_batch-5_for-approval.md` | §9 Vollenweider line: labelled correction to the "predict the same observations" sentence (GPT review 07 §4). |
 
 
 ## C. Open: questions for Chad
@@ -62,7 +64,7 @@ Not a record item; logged so both models work from the same words. Chad's verbat
 | Q2 | Help wording | Applied in `8604de0`, in Chad's words. |
 | Q3 | Covid | Chad's position: the pause showed the direction things go when humans step back, and recovery takes time. Agreed figures (GPT review 06): global fossil CO₂ emissions fell about 5.4% in 2020 (Global Carbon Budget 2021); atmospheric CO₂ kept rising; some air-quality measures improved substantially and fast (NASA: NO₂ down 20–50% in 50 of 61 cities against modelled baselines). Different measures responded at different rates; none of this rebuts his point. Candidate §9 reading. |
 | Q5 | Arjuna in detail; Black Elk, Hildegard, Julian | `readings/2026-12-17_claude_arjuna-and-others.md`, revised after GPT review 06. Julian's fifteen-plus years of seeking the meaning is the closest parallel to Chad's question. |
-| Q7 | Drawings by those who saw; Mother Earth against Q6(3) | `readings/2026-12-19_claude_drawings-by-those-who-saw.md`; Mother Earth assessment in `for-gpt/2026-12-19_11_claude_drawings-and-mother-earth.md`. **Answered, Chad, 19 December 2026:** "mother earth to date is just my control centre there are a lot more specs coming and once that is built i can start connecting dots and branch out from my control centre". So the showing comes first, and connecting is planned as a later stage. **Reddit drawing: closed by Chad.** His report: the man doesn't draw, had a sudden urge in his office, drew it, thought "this is god", posted it and moved on, and didn't respond to Chad afterwards, including to Chad's drawing. This is Chad's second-hand report of the man's words; the file and post are not in the record. |
+| Q7 | Drawings by those who saw; Mother Earth against Q6(3) | `readings/2026-12-19_claude_drawings-by-those-who-saw.md`; Mother Earth assessment in `for-gpt/2026-12-19_11_claude_drawings-and-mother-earth.md`. Both revised or superseded after GPT review 07. **Answered, Chad, 19 December 2026:** "mother earth to date is just my control centre there are a lot more specs coming and once that is built i can start connecting dots and branch out from my control centre". So the showing comes first, and connecting is planned as a later stage. **Reddit drawing: closed by Chad.** His report: the man doesn't draw, had a sudden urge in his office, drew it, thought "this is god", posted it and moved on, and didn't respond to Chad afterwards, including to Chad's drawing. This is Chad's second-hand report of the man's words; the file and post are not in the record. |
 | Q6 | GPT's four questions (review 06) | Why it happened; what response Chad thinks follows; which actions could advance his aim to "live with earth again"; what would count as enough. The aim can be examined by its observable effects without settling the origin. |
 | Q4 | Comparison with texts describing encounters | `readings/2026-12-17_claude_recorded-encounters-compared.md`, revised after GPT review 06. |
 
