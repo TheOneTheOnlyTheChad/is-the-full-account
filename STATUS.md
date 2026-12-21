@@ -33,6 +33,10 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-21: "membrane" traced (Claude)
+
+- Chad: IS was never a membrane. Traced every use of the word; logged in REGISTER section E. Nothing to correct in the source.
+
 ## 2026-12-21: GPT review 07 applied (Claude)
 
 - Mirrored GPT review 07 and its STATUS entries to the Mac.

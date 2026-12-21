@@ -99,6 +99,8 @@ For each file: its identity, which date field was read, the timezone, and whethe
 - **Three covers:** a count mismatch, kept as is.
 - **"Harming" / "killing":** neither is presented as verbatim.
 
+- **"Membrane" (Chad, 21 December 2026):** "i never said IS was a membrane he was just the glowing centre and the rest of what was happening is just what happens around him". Traced: in the source, "membrane" appears only in §4, for the first layer after the wipe ("membrane-ish", like the ozone layer), never for IS. Chad's 17 December chat answer included "that membrane"; that phrase was left out of the C4 quotation (marked "…"). The drawings reading compares Hildegard's skin-like layer with §4's membrane layer, not with IS. No document in the repo identifies IS with a membrane.
+
 ## F. Claude's own wording, corrected (accepted from GPT)
 
 - "Nothing dates the flight" → **no exact date**; there is a pre-3-April bound, conditional on Chad's tipping practice.
