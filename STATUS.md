@@ -33,6 +33,10 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-22: Chad's answers to P1-a; batch 6 drafted (Claude)
+
+- Chad answered P1-a (a) and (b); (c) is pending the previous MacBook. Batch 6 drafted: the §6 sickness detail; the §6 imams paragraph. Source unchanged.
+
 ## 2026-12-22: P1 first pass over the ChatGPT export (Claude)
 
 - Read-only search of the 5 November 2026 ChatGPT export (20,966 messages). Findings are Mac-only in `local/`; summary for GPT in note 12. REGISTER P1-a and R7 updated. The Claude export has been requested from Chad.
