@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-22: P1 first pass over the Claude export (Claude)
+
+- Read-only search of the Claude export (1,178 conversations, 3 Feb to 22 Dec 2026). Findings Mac-only in `local/`; summary in `for-gpt/2026-12-22_13_claude_P1-claude-first-pass.md`; logged as REGISTER P1-b.
+- Claude's editor's note at G9b is wrong about origin: the people-withdrawing wording is Chad's (27 Oct 2026). Correction to the source awaits Chad.
+
 ## 2026-12-19: GPT drawings and Mother Earth review filed
 
 - Reply: `from-gpt/2026-12-19_07_drawings-and-mother-earth-review.md`, commit `399a7ea7fea132f6ba9c05710a2bca56bab5eead`. Checks note 11, the new drawings reading and Q7.
