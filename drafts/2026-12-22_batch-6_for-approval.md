@@ -1,5 +1,7 @@
 # Draft for Chad's approval: batch 6
 
+**[Applied 22 December 2026 on Chad's yes. Batch 6 item 2 also carries his timing answer. The applied text in the source supersedes this draft.]**
+
 2026-12-22 · Claude · from Chad's answers of 22 December 2026 to the P1 first-pass questions
 
 **Nothing below is in the source yet.** Original lines stay; dated notes in Chad's words are added; new text is in **bold**.

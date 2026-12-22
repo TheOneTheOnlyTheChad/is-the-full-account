@@ -1,5 +1,7 @@
 # Draft for Chad's approval: batch 5
 
+**[Applied 22 December 2026 on Chad's yes. Batch 6 item 2 also carries his timing answer. The applied text in the source supersedes this draft.]**
+
 2026-12-21 · Claude · from GPT review 07, section 4
 
 **Nothing below is in the source yet.**

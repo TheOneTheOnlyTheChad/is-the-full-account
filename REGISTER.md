@@ -28,14 +28,13 @@ Last updated 2026-12-17 (Claude), after batch 3 items 1–3 were applied.
 | G9b | §6, "making clear": the people wording is not Chad's; it is about the thing | `e119ee0` |
 | B3 1–3 | Read-in amended; four Claude summaries labelled as editor's notes (plus the G9b explanation); trimmed quotes marked; C3 restored in full | `15eba0d` |
 | B4, Limits move, Q2 | §7 doodle row (Chad's words); §6 limits reading moved to §9 with pointer (Chad's "yes" read as "move"; confirmed by Chad 17 December 2026: "yes to updating"); §6 stronger help wording in Chad's words | `8604de0` |
+| B5, B6 | §9 Franz line editor's note; §6 sickness (20–30 min, continuing outside); §6 imams paragraph, with Chad's timing (from right after the flight, in Johannesburg, up to the Africa trip; no individual dates) | see STATUS |
 | C2 / G1, C2c | 0:1, in §6, §8 and §9. After Augrabies, at the Bedfordview flat; seen, nothing said; the meaning came later; "tied it to" and "saw it in" binary are the same; later exchange in which IS said no one will work it out ("recently"); LOOK as Chad's realisation and Mother Earth in §9 | `3976bc4` |
 
 ## B. Drafted: awaiting Chad's approval
 
-| ID | Where | What |
-| --- | --- | --- |
-| B6 | `drafts/2026-12-22_batch-6_for-approval.md` | §6: sickness 20–30 min, continuing outside; new paragraph on telling the imams and the four people's question, in Chad's words. |
-| B5 | `drafts/2026-12-21_batch-5_for-approval.md` | §9 Vollenweider line: labelled correction to the "predict the same observations" sentence (GPT review 07 §4). |
+None at present.
+
 
 
 ## C. Open: questions for Chad
