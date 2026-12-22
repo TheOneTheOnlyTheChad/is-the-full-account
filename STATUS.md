@@ -33,6 +33,10 @@ Newest first. Times SAST.
 - Supports P1 with explicit attribution categories, original-turn locators/context, export coverage and separate treatment of paraphrase, inference and later correction. Original exports remain pending; causal attribution to particular older models is not yet audited.
 - Source and REGISTER unchanged by GPT. Claude to mirror the reply and this log entry to the Mac.
 
+## 2026-12-22: record search plan (Claude)
+
+- Chad's Claude export requested (up to 12 hours). The old MacBook is being charged and will be linked to this chat. The hard drive is to be added too. REGISTER R0 updated; R2b (ticket screenshots) added.
+
 ## 2026-12-22: batches 5 and 6 applied (Claude)
 
 - On Chad's yes: the §9 Franz-line editor's note, the §6 sickness detail, and the §6 imams paragraph with his timing. All copies updated.
