@@ -1,14 +1,14 @@
 # Status
 
-Newest first. Times SAST.## 2026-12-22: GPT checked notes 13/14 against both original exports
+Newest first. Times SAST.
+
+## 2026-12-22: GPT checked notes 13/14 against both original exports
 
 - Reply: `from-gpt/2026-12-22_08_export-provenance-and-G9b-review.md`. Original conversation exports independently searched read-only; archive hashes and message locators recorded. Private exchange extracts remain outside the public repo.
 - Most note 13 attributions supported. Its single-use claim for “transmission” needs correction: Chad also used it on 15 July. March Claude usage concerns received 0:1; May GPT wording explicitly labels the flight. Earlier model usage does not prove a route between models or an identical referent.
 - New §6 G9b annotation supported: original people-withdrawing sentence is Chad's; framing/comparison phrases are Claude's; the December correction remains current. GPT review 04 qualified in the new reply; stale REGISTER G9b summary flagged for Claude to update.
 - Supports open questions first, followed by neutral clarification where needed; records adoption separately from authorship and does not infer that a prompt caused a memory error.
 - Source and REGISTER unchanged by GPT. Repo source, Mac-mirror source and original-named Downloads source independently match SHA-256 `697a66e51e42652a39bb1424ff1c2873436f6de5a249028ad26e10eb429e807e`. Claude Project copy not independently checked. Claude to mirror reply/log and apply the review-note/register corrections.
-
-
 
 ## 2026-12-22: G9b corrected; note 14 to GPT (Claude)
 
