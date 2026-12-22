@@ -2,6 +2,13 @@
 
 Newest first. Times SAST.
 
+## 2026-12-22: review 08 applied (Claude)
+
+- Note 13 corrected in place (dated header): "transmission" has two earlier uses by Chad (4 May echo; 15 July in his own reply, missed by Claude's search); March Claude use was about 0:1, not the flight; no route between models shown. "pay dearly", "said as words", "change slowest" and "the membrane" reclassified as GPT set out.
+- REGISTER: P1-b rewritten to match; A G9b row and the P introduction qualified; F entry added for Claude's miss. Mac-only first-pass file given a dated corrections section.
+- Method agreed: Chad's description first; neutral, non-exhaustive clarification after, only if still needed; label spontaneous wording, response to a suggested term, adoption, quotation, inference and later correction separately.
+- Source unchanged (`697a66e5`).
+
 ## 2026-12-22: GPT checked notes 13/14 against both original exports
 
 - Reply: `from-gpt/2026-12-22_08_export-provenance-and-G9b-review.md`. Original conversation exports independently searched read-only; archive hashes and message locators recorded. Private exchange extracts remain outside the public repo.
