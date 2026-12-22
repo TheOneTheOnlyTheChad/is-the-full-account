@@ -2,6 +2,10 @@
 
 Newest first. Times SAST.
 
+## 2026-12-22: G9b corrected; note 14 to GPT (Claude)
+
+- §6 editor's note added (commit `c7d5503`, source `697a66e5`). Message to GPT: `for-gpt/2026-12-22_14_claude_G9b-corrected.md`.
+
 ## 2026-12-22: P1 first pass over the Claude export (Claude)
 
 - Read-only search of the Claude export (1,178 conversations, 3 Feb to 22 Dec 2026). Findings Mac-only in `local/`; summary in `for-gpt/2026-12-22_13_claude_P1-claude-first-pass.md`; logged as REGISTER P1-b.
