@@ -2,6 +2,10 @@
 
 Newest first. Times SAST.
 
+## 2026-12-23: records search paused; pivot to the purpose question (Claude)
+
+- Chad checked the old MacBook himself: files are transferred copies; the GarageBand project shows its last-modified date only (REGISTER R0). Chad: "we need to pivot because i think we have turned this morning into a forensic exercise than what i am supposed to actually do with what i saw." Next: REGISTER Q.
+
 ## 2026-12-22: review 08 applied (Claude)
 
 - Note 13 corrected in place (dated header): "transmission" has two earlier uses by Chad (4 May echo; 15 July in his own reply, missed by Claude's search); March Claude use was about 0:1, not the flight; no route between models shown. "pay dearly", "said as words", "change slowest" and "the membrane" reclassified as GPT set out.
