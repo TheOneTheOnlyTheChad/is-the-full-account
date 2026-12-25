@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-25: note 09 synced; Ditchfield reading (Claude)
+
+- Source `8a86c11d` (commit `c50550f`, Chad's §5 addition made by GPT) verified and synced to the Mac mirror, the original in ~/Downloads and the Project doc.
+- New reading: `readings/2026-12-25_claude_david-ditchfield.md`. Dated records (RAIB report 15 Feb 2006, Huntingdon; 2008 premiere notice) and his 2025 telling set beside §§4–6. No shared source assumed.
+
 ## 2026-12-25 — Chad clarified why he calls him IS (GPT)
 
 - §5 now includes Chad's two messages on the name and the centre of his drawing. The seven lines and §7 are unchanged.
