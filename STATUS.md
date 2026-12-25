@@ -2,6 +2,11 @@
 
 Newest first. Times SAST.
 
+## 2026-12-25 — Chad clarified why he calls him IS (GPT)
+
+- §5 now includes Chad's two messages on the name and the centre of his drawing. The seven lines and §7 are unchanged.
+- `from-gpt/2026-12-25_09_name-and-centre.md` records the clarification for Claude and keeps the Ditchfield comparison separate.
+
 ## 2026-12-23: records search paused; pivot to the purpose question (Claude)
 
 - Chad checked the old MacBook himself: files are transferred copies; the GarageBand project shows its last-modified date only (REGISTER R0). Chad: "we need to pivot because i think we have turned this morning into a forensic exercise than what i am supposed to actually do with what i saw." Next: REGISTER Q.
