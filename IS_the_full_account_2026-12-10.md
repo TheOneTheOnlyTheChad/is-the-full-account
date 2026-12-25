@@ -124,6 +124,10 @@ The layers I have no words for are not described here. Their positions in the se
 
 The hum increased dramatically — almost like radiation. Not deafening, but consuming. I have no better words for it.
 
+**Why I call him IS** (Chad's words to GPT, 25 December 2026). "i call him IS because because he said everything just IS and that he made everything"
+
+"yeah IS, God whatever anyone wants to call him, that center i drew is him"
+
 **What was said.** This is where he started to say more than LOOK. I said nothing back. I'd already been stopped from asking questions, so I listened and looked. In my head I thought there'd be a gap at some point where I could ask something.
 
 In order, his words:
